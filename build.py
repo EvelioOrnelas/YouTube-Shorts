@@ -282,7 +282,7 @@ def main(story_path, out_dir):
 
     # 3. frames → ffmpeg
     cache = {}
-    grains = [(rng.standard_normal((H, W, 1)) * 9).astype(np.float32) for _ in range(8)]
+    grains = [(rng.standard_normal((H, W, 1)) * 6).astype(np.float32) for _ in range(8)]
     nframes = int(total * FPS); flick = 1.0; xfade = 10
     raw_video = f"{tmp}/video.mp4"
     p = subprocess.Popen(["ffmpeg", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
@@ -324,8 +324,8 @@ def main(story_path, out_dir):
     write_ass(f"{tmp}/caps.ass", timeline, story["title"])
     out = os.path.join(out_dir, f"{story['id']}_{story['title'].lower().replace(' ', '_')}.mp4")
     sh(["ffmpeg", "-y", "-i", raw_video, "-i", f"{tmp}/mix.wav", "-vf", f"ass={tmp}/caps.ass",
-        "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
-        "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out])
+        "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-maxrate", "6M", "-bufsize", "12M",
+        "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out])
     print(json.dumps({"video": out, "seconds": round(total, 2)}))
 
 
