@@ -22,3 +22,16 @@ These are the owner's standing rules for every video. Check them before writing 
 13. **Upload as private only.** The owner reviews each video and publishes it.
 14. **Don't notify subscribers** on upload.
 15. After each upload, record the YouTube ID in `story.json` and rerun `engine/catalog.py`.
+
+## YouTube metadata
+Every `script.json` carries `youtube_title`, `description`, `tags`, `pinned_comment` and `playlist`.
+
+16. **Title:** hook first, 40–50 characters, no hashtags. Name the rule or the threat (e.g. "My Motel Had One Rule: Never Open Room 6"). Multi-part stories end with `(Pt N)`.
+17. **Description:** 1–2 first-person lines that tease the hook without spoiling the cliffhanger, then a call to follow, then exactly three hashtags on the last line: `#scarystories #horrorstories #shorts`.
+    - Part 1 says "Part 2 is next. Follow so you don't miss it." Never promise a day ("tomorrow"), since the owner picks the publish time.
+    - Part 2 says "Watch Part 1 first:" with Part 1's link.
+    - One-part stories say "A new original scary story every night. Subscribe so you don't miss one."
+18. **Tags:** 8–10, specific to the story (setting, threat, story name) plus `scary stories`, `horror stories`. Don't tag `shorts`.
+19. **Pinned comment:** one question about the mystery that invites a guess, ending with 👀. The owner pins it after publishing.
+20. **Playlist:** every multi-part story gets a playlist named after the story, with parts in order. Once Part 2 is up, set Part 1's "Related video" to Part 2.
+21. **Upload settings:** Not made for kids · Category: Entertainment · AI disclosure ("altered or synthetic"): **No** for the stylized 3D look, since YouTube doesn't require it for animated content. Answer **Yes** if a video ever uses photorealistic people or places.
