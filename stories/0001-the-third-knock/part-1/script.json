@@ -1,0 +1,62 @@
+{
+  "id": "0001",
+  "title": "The Third Knock",
+  "youtube_title": "Never Answer the Third Knock #shorts #scarystories",
+  "description": "My grandmother had one rule about her farmhouse. I should have listened.\n\nA new original scary story every night.\n\n#scarystories #horrorstories #shorts #creepy",
+  "tags": [
+    "scary stories",
+    "horror stories",
+    "creepy",
+    "shorts",
+    "short horror"
+  ],
+  "lines": [
+    {
+      "text": "My grandmother had one rule about her farmhouse.",
+      "scene": "house"
+    },
+    {
+      "text": "If someone knocks three times after midnight, you do not answer.",
+      "scene": "door"
+    },
+    {
+      "text": "Last winter, I stayed there while she was in the hospital.",
+      "scene": "house"
+    },
+    {
+      "text": "The first night, at twelve forty, someone knocked.",
+      "scene": "door",
+      "sfx": "knock2"
+    },
+    {
+      "text": "Once. Twice. Then nothing.",
+      "scene": "hallway"
+    },
+    {
+      "text": "The second night, two knocks again.",
+      "scene": "door",
+      "sfx": "knock2"
+    },
+    {
+      "text": "And then a voice through the door. Soft. Patient.",
+      "scene": "door"
+    },
+    {
+      "text": "It was my grandmother. Mijo, it's cold. Let me in.",
+      "scene": "hallway"
+    },
+    {
+      "text": "I was already reaching for the lock when my phone lit up.",
+      "scene": "phone"
+    },
+    {
+      "text": "The hospital. She passed away an hour ago.",
+      "scene": "phone"
+    },
+    {
+      "text": "Then came the third knock.",
+      "scene": "black",
+      "sfx": "knock1"
+    }
+  ]
+}

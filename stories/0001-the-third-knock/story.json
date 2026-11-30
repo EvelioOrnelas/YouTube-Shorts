@@ -1,0 +1,26 @@
+{
+  "id": "0001",
+  "slug": "the-third-knock",
+  "title": "The Third Knock",
+  "status": "complete",
+  "total_parts": 1,
+  "logline": "Grandmother's rule: never answer three knocks after midnight.",
+  "narrator": "narrator",
+  "narrator_voice": {
+    "voice": "en_US-ryan-high",
+    "pitch": 0.91,
+    "speed": 1.18,
+    "reverb": 0.25
+  },
+  "production": "2D pilot (free tools)",
+  "cast": {},
+  "outline": [],
+  "parts": [
+    {
+      "part": 1,
+      "status": "uploaded (private)",
+      "youtube_id": "XN_JkOfoWI0",
+      "seconds": 40.8
+    }
+  ]
+}

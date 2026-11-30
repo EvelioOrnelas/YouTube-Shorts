@@ -1,32 +1,67 @@
-# YouTube-Shorts: scary story series
+# YouTube-Shorts
 
-This repo makes original scary-story YouTube Shorts (9:16, under 60s) that run as **multi-part series**. Every part ends on a cliffhanger and a "Part N tomorrow" end card, and every part after the first opens with a short recap. It uses free tools only: Piper voices, procedurally drawn scenes and character silhouettes, synthesized sound effects, and burned-in captions.
+This repo makes the scary-story Shorts for the **BloodHound022** channel. Stories run in parts, and every part ends on a cliffhanger.
 
-## Layout
+- **[CATALOG.md](CATALOG.md)**: every story and part, its status, YouTube link, and what's up next.
+- **[RULES.md](RULES.md)**: the channel's standing rules. Read them before writing or building.
 
-- `build.py`: builds one part. Run it as `python3 build.py stories/<series>/<NN>.json out/`.
-- `setup.sh`: installs Piper and downloads every voice used by the cast.
-- `series/<slug>.json`: the series bible: name, total parts, logline, **cast** (voice, look and caption color for each character), and a part-by-part **outline** with each part's cliffhanger. Read it before writing any part.
-- `stories/<slug>/<NN>.json`: one file per part.
-- `stories/singles/`: standalone one-off stories (the old format still builds).
-- `episodes.json`: the log of every series and episode, with YouTube IDs. It says which part of which series is due next.
+## Where everything lives
 
-The `videos` branch holds only the latest built Short (`latest.mp4`) so Zapier can fetch it for upload. That branch is force-pushed each time.
+```
+YouTube-Shorts/                    (main branch: words and code)
+├── CATALOG.md                     status board (generated, don't edit)
+├── RULES.md                       channel rules
+├── engine/
+│   ├── build.py                   script.json → finished .mp4
+│   ├── catalog.py                 rebuilds CATALOG.md from every story.json
+│   └── setup.sh                   installs the voice engine + voices
+└── stories/
+    └── 0002-pinewood-motel/       one folder per story
+        ├── story.json             the story bible: logline, cast, outline, part statuses
+        ├── characters/            character reference notes / images
+        ├── part-1/script.json     one folder per part (= one video)
+        └── part-2/script.json
 
-## Part file format
+videos branch                      (finished videos, same layout)
+└── 0002-pinewood-motel/
+    ├── part-1.mp4
+    └── part-2.mp4
+```
+
+| What | Where |
+|---|---|
+| Story bible, cast, outline, statuses | `stories/<NNNN-slug>/story.json` |
+| A part's script | `stories/<NNNN-slug>/part-<N>/script.json` |
+| Finished videos | `videos` branch, `<NNNN-slug>/part-<N>.mp4`, recent parts only |
+| Every published video, permanently | YouTube (the IDs are in `story.json` and `CATALOG.md`) |
+| AI pictures and clips | Higgsfield, one project per story (the project ID is in `story.json`) |
+
+The `videos` branch holds only recent videos and gets rewritten when it's cleaned up, so the repo stays small. YouTube is the permanent archive.
+
+## Making the next video
+
+1. Open `CATALOG.md` and find **Up next**.
+2. Read that story's `story.json` (cast, outline) and the previous part's script.
+3. Write `part-<N>/script.json` following `RULES.md`.
+4. Generate the scene pictures and the 2–3 key clips in Higgsfield, after quoting the cost and getting an OK.
+5. Run `bash engine/setup.sh` (first time only), then `python3 engine/build.py stories/<NNNN-slug>/part-<N>/script.json out/`.
+6. Watch it. Copy the result to the `videos` branch as `<NNNN-slug>/part-<N>.mp4`, then upload to YouTube as **private**.
+7. Set the part's status and `youtube_id` in `story.json`, run `python3 engine/catalog.py`, and commit.
+
+New stories get the next number: `0003-<slug>`, `0004-<slug>`, and so on.
+
+## script.json format
 
 ```json
 {
-  "id": "02",
+  "id": "0002-2",
   "title": "The Pinewood Motel, Part 2",
-  "series": {"slug": "pinewood", "name": "The Pinewood Motel", "part": 2, "total_parts": 5},
-  "narrator": "maya",
+  "series": {"name": "The Pinewood Motel", "part": 2, "total_parts": 5},
   "youtube_title": "Room 6 Knew Her Name (Part 2) #shorts #scarystories",
-  "description": "...\n\nPart 3 tomorrow. Follow so you don't miss it.\n\n#scarystories #horrorstories #shorts #creepy #series",
+  "description": "...\n\n#scarystories #horrorstories #shorts #creepy #series",
   "tags": ["scary stories", "horror stories", "creepy", "shorts", "horror series"],
   "lines": [
     {"text": "Last time: Room 6 called me by name.", "recap": true, "scene": "desk"},
-    {"text": "Then the door behind me opened.", "recap": true, "scene": "door", "open": true},
     {"text": "It was Danny.", "scene": "door", "open": true, "chars": [{"who": "danny", "x": 0.5}]},
     {"text": "You look like you saw a ghost.", "speaker": "danny", "scene": "desk", "chars": ["danny"]}
   ]
@@ -36,23 +71,16 @@ The `videos` branch holds only the latest built Short (`latest.mp4`) so Zapier c
 ### Line fields
 
 - `text`: what is spoken. It's also the caption.
-- `speaker`: a cast key such as `hale`. If it's left out, the narrator speaks. Character lines get that character's voice, a colored italic caption and a name tag.
-- `voice_fx`: per-line voice tweaks, such as `{"phone": true}` for a voice over the phone line, or `{"whisper": true}`.
-- `scene`: one of `motel`, `desk`, `walkway`, `door`, `hallway`, `house`, `phone`, `black`.
-  - `motel`: `label` is the sign text.
-  - `desk`: `phone_light: true` turns on the red light, and `missing_key: 6` leaves that hook empty.
-  - `walkway` and `door`: `label` is the room number. On a `door`, `open: true` shows a dark open doorway.
-  - `phone`: `label` is the sender, `body` is up to two lines, and `time` is the clock.
-- `chars`: silhouettes in the shot, given as `"hale"` or `{"who": "hale", "x": 0.7, "scale": 0.8}`. A cast member's `figure` is one of `woman`, `man`, `old_man`, `child` or `figure` (a tall, thin entity with glowing eyes).
-- `sfx`: `knock`, `ring`, `creak`, `thud` or `whisper`, with an optional count such as `knock3`. A `sting` plays automatically on the cut to the end card.
-- `recap`: shows a faded "PREVIOUSLY" flashback. Use it on the first one or two lines of every part after Part 1.
+- `speaker`: a cast key from `story.json`. If it's left out, the narrator speaks.
+- `voice_fx`: per-line voice tweaks, `{"phone": true}` or `{"whisper": true}`.
+- `scene`: a drawn set: `motel`, `desk`, `walkway`, `door`, `hallway`, `house`, `phone` or `black`. Scene options:
+  - `label`: room number or sign text
+  - `open`: door open
+  - `phone_light`
+  - `missing_key`
+  - `body` and `time`: for the `phone` scene
+- `chars`: silhouettes in the shot, like `"hale"` or `{"who": "hale", "x": 0.7, "scale": 0.8}`.
+- `sfx`: `knock`, `ring`, `creak`, `thud` or `whisper`, with an optional count, like `knock3`.
+- `recap`: marks a "PREVIOUSLY" flashback line.
 
-## Writing rules
-
-- Every part has a **recap of 1 to 2 lines** (except Part 1), then **one new development**, then a **cliffhanger as the very last line**. Don't explain the cliffhanger.
-- Follow the series outline. If a part changes the plan, update the outline in `series/<slug>.json` in the same commit so later parts stay consistent.
-- Don't put a character in a shot before the story reveals them, because that spoils the cliffhanger.
-- Aim for 9 to 12 lines and 90 to 130 words. Recap plus story plus the 2.8s end card has to stay under 59s. The build prints the length and warns when it's over.
-- The final part's end card says "THE END". Add `"next_tease"` to plug the next series.
-- Original stories only, PG-13: no gore, sexual content, self-harm or real people.
-- Upload as **private** only. The owner reviews and publishes.
+Route B adds an `image` field (an AI still) and a `clip` field (an AI video) per line. They take over from the drawn `scene` when they're present.

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build a vertical scary-story Short (one part of a series) from a story JSON.
 
-usage: python3 build.py stories/<series>/<NN>.json [out_dir]
+usage: python3 engine/build.py stories/<NNNN-slug>/part-<N>/script.json [out_dir]
 Free tools only: Piper TTS voices, procedural PIL visuals, numpy audio, ffmpeg.
 See README.md for the story format.
 """
@@ -9,7 +9,7 @@ import json, math, os, random, subprocess, sys, wave
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-HERE = os.path.dirname(os.path.abspath(__file__))
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # repo root
 VOICE_DIR = os.environ.get("SCARY_VOICE_DIR", "/home/claude/voices")
 DEFAULT_NARRATOR = {"voice": "en_US-lessac-high", "pitch": 0.97, "speed": 1.10, "reverb": 0.25}
 W, H, FPS, SR = 1080, 1920, 30, 44100
@@ -461,7 +461,7 @@ def endcard_image(story):
     im = Image.composite(Image.new("RGB", (W, H), (70, 18, 22)), im, g.filter(ImageFilter.GaussianBlur(160)))
     d = ImageDraw.Draw(im)
     final = s.get("part") == s.get("total_parts")
-    big = story.get("end_card", "THE END" if final else "TO BE CONTINUED")
+    big = story.get("end_card") if isinstance(story.get("end_card"), str) else ("THE END" if final else "TO BE CONTINUED")
     d.text((W // 2, 760), big, font=font(FONT_SERIF, 84 if len(big) < 16 else 70), fill=(235, 225, 215), anchor="mm")
     if not final:
         d.text((W // 2, 900), f"PART {s.get('part', 1) + 1} TOMORROW", font=font(FONT_BOLD, 64), fill=(255, 90, 90), anchor="mm")
@@ -531,13 +531,15 @@ Style: Tag,DejaVu Sans,46,&H0080C8E6,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,10
 
 
 # ---------------- main ----------------
+def load_story_bible(story_path):
+    """story.json lives two levels up: stories/<NNNN-slug>/story.json next to part-N/script.json"""
+    sp = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(story_path))), "story.json")
+    return json.load(open(sp)) if os.path.exists(sp) else {}
+
+
 def load_cast(story, story_path):
-    cast = {}
-    s = story.get("series", {})
-    if s.get("slug"):
-        sp = os.path.join(HERE, "series", s["slug"] + ".json")
-        if os.path.exists(sp):
-            cast.update(json.load(open(sp)).get("cast", {}))
+    bible = load_story_bible(story_path)
+    cast = dict(bible.get("cast", {}))
     cast.update(story.get("cast", {}))
     return cast
 
@@ -545,9 +547,10 @@ def load_cast(story, story_path):
 def main(story_path, out_dir):
     story = json.load(open(story_path)); os.makedirs(out_dir, exist_ok=True)
     tmp = os.path.join(out_dir, "tmp"); os.makedirs(tmp, exist_ok=True)
+    bible = load_story_bible(story_path)
     cast = load_cast(story, story_path)
-    narrator_key = story.get("narrator", "narrator")
-    narrator = cast.get(narrator_key, DEFAULT_NARRATOR) if narrator_key != "narrator" else DEFAULT_NARRATOR
+    narrator_key = story.get("narrator", bible.get("narrator", "narrator"))
+    narrator = cast.get(narrator_key) if narrator_key in cast else {**DEFAULT_NARRATOR, **bible.get("narrator_voice", {})}
     seed = abs(hash(story_path)) % (2 ** 31)
     rng = np.random.default_rng(seed); random.seed(seed)
 
@@ -574,7 +577,8 @@ def main(story_path, out_dir):
         t = end
     content_end = t + TAIL_HOLD
     spans[-1][1] = content_end; spans[0][0] = 0.0
-    total = content_end + ENDCARD
+    use_card = bool(story.get("end_card"))  # off by default: the cliffhanger line is the ending
+    total = content_end + (ENDCARD if use_card else 0.7)
     sfx_events.append((content_end - 0.05, "sting"))
     if total > 59.0:
         print(f"WARNING: {total:.1f}s is over the Shorts limit; shorten the story", file=sys.stderr)
@@ -594,7 +598,7 @@ def main(story_path, out_dir):
     # 3. frames
     cache = {}
     grains = [(rng.standard_normal((H, W, 1)) * 6).astype(np.float32) for _ in range(8)]
-    endcard = endcard_image(story)
+    endcard = endcard_image(story) if use_card else np.zeros((H, W, 3), np.float32)
     nframes = int(total * FPS); flick = 1.0; xfade = 10
     shocks = [st for st, name in sfx_events if name in ("knock", "thud", "sting")]
     raw_video = f"{tmp}/video.mp4"
@@ -640,8 +644,10 @@ def main(story_path, out_dir):
 
     # 4. captions + mux
     write_ass(f"{tmp}/caps.ass", timeline, story, cast)
-    slug = story.get("series", {}).get("slug", "single")
-    out = os.path.join(out_dir, f"{slug}_{story['id']}.mp4")
+    story_dir = os.path.basename(os.path.dirname(os.path.dirname(os.path.abspath(story_path))))
+    part_dir = os.path.basename(os.path.dirname(os.path.abspath(story_path)))
+    os.makedirs(os.path.join(out_dir, story_dir), exist_ok=True)
+    out = os.path.join(out_dir, story_dir, f"{part_dir}.mp4")
     sh(["ffmpeg", "-y", "-i", raw_video, "-i", f"{tmp}/mix.wav", "-vf", f"ass={tmp}/caps.ass",
         "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-maxrate", "6M", "-bufsize", "12M",
         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out])
