@@ -48,6 +48,11 @@
       "reference_image": {
         "file": "characters/hale.jpg",
         "higgsfield_job": "2bbaac3d-e508-4ef0-97bc-4caace9b22fd"
+      },
+      "tts": {
+        "engine": "elevenlabs",
+        "higgsfield_voice_id": "30fc8796-ceb6-4a66-b3a7-4a145ef7f346",
+        "name": "Arthur"
       }
     },
     "room6": {
@@ -88,7 +93,7 @@
       "part": 1,
       "status": "built (3D, not uploaded)",
       "youtube_id": null,
-      "seconds": 45.2
+      "seconds": 44.9
     },
     {
       "part": 2,

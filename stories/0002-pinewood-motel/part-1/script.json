@@ -31,7 +31,8 @@
       "text": "Room six is never rented. Whatever you hear, you do not open it.",
       "speaker": "hale",
       "image": "scenes/03-hale-warning.jpg",
-      "clip": "clips/03-hale-warning.mp4"
+      "clip": "clips/03-hale-warning.mp4",
+      "audio": "voice/02.mp3"
     },
     {
       "text": "Room six had been empty for thirty years.",
@@ -101,6 +102,12 @@
       "engine": "elevenlabs via Higgsfield text2speech_v2",
       "voice_id": "731b4ffe-e95e-59f4-8c00-81608936091f",
       "name": "Ainsley"
+    },
+    "hale_voice": {
+      "engine": "elevenlabs via Higgsfield text2speech_v2",
+      "voice_id": "30fc8796-ceb6-4a66-b3a7-4a145ef7f346",
+      "name": "Arthur",
+      "job": "226088e7-e890-45d4-8ac8-85c4eb5a1c32"
     }
   }
 }
