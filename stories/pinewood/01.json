@@ -1,0 +1,106 @@
+{
+  "id": "01",
+  "title": "The Pinewood Motel, Part 1",
+  "series": {
+    "slug": "pinewood",
+    "name": "The Pinewood Motel",
+    "part": 1,
+    "total_parts": 5
+  },
+  "narrator": "maya",
+  "youtube_title": "Never Open Room 6 (Part 1) #shorts #scarystories",
+  "description": "My first night shift at the Pinewood Motel came with one rule. Room 6 already knew my name.\n\nPart 2 tomorrow. Follow so you don't miss it.\n\n#scarystories #horrorstories #shorts #creepy #series",
+  "tags": [
+    "scary stories",
+    "horror stories",
+    "creepy",
+    "shorts",
+    "horror series",
+    "pinewood motel"
+  ],
+  "lines": [
+    {
+      "text": "I took the night shift at the Pinewood Motel because nobody else would.",
+      "scene": "motel",
+      "chars": [
+        {
+          "who": "maya",
+          "x": 0.3,
+          "scale": 0.9
+        }
+      ]
+    },
+    {
+      "text": "On my first night, the owner gave me one rule.",
+      "scene": "desk",
+      "chars": [
+        {
+          "who": "hale",
+          "x": 0.72,
+          "scale": 0.78
+        }
+      ]
+    },
+    {
+      "text": "Room six is never rented. Whatever you hear, you do not open it.",
+      "speaker": "hale",
+      "scene": "desk",
+      "chars": [
+        {
+          "who": "hale",
+          "x": 0.72,
+          "scale": 0.78
+        }
+      ]
+    },
+    {
+      "text": "Room six had been empty for thirty years.",
+      "scene": "walkway",
+      "label": "6"
+    },
+    {
+      "text": "At two a.m., the desk phone rang.",
+      "scene": "desk",
+      "phone_light": true,
+      "sfx": "ring2"
+    },
+    {
+      "text": "The light said room six.",
+      "scene": "desk",
+      "phone_light": true
+    },
+    {
+      "text": "Maya. You left me here.",
+      "speaker": "room6",
+      "voice_fx": {
+        "phone": true
+      },
+      "scene": "door",
+      "label": "6",
+      "sfx": "whisper"
+    },
+    {
+      "text": "I never told anyone here my name.",
+      "scene": "desk",
+      "chars": [
+        {
+          "who": "maya",
+          "x": 0.5,
+          "scale": 0.78
+        }
+      ]
+    },
+    {
+      "text": "Then the key to room six fell off its hook.",
+      "scene": "desk",
+      "missing_key": 6,
+      "sfx": "thud"
+    },
+    {
+      "text": "And the door behind me creaked open.",
+      "scene": "door",
+      "open": true,
+      "sfx": "creak"
+    }
+  ]
+}
