@@ -19,11 +19,13 @@
   "lines": [
     {
       "text": "I took the night shift at the Pinewood Motel because nobody else would.",
-      "image": "scenes/01-motel.jpg"
+      "image": "scenes/01-motel.jpg",
+      "audio": "voice/00.mp3"
     },
     {
       "text": "On my first night, the owner gave me one rule.",
-      "image": "scenes/02-desk-hale.jpg"
+      "image": "scenes/02-desk-hale.jpg",
+      "audio": "voice/01.mp3"
     },
     {
       "text": "Room six is never rented. Whatever you hear, you do not open it.",
@@ -33,16 +35,19 @@
     },
     {
       "text": "Room six had been empty for thirty years.",
-      "image": "scenes/04-walkway.jpg"
+      "image": "scenes/04-walkway.jpg",
+      "audio": "voice/03.mp3"
     },
     {
       "text": "At two a.m., the desk phone rang.",
       "sfx": "ring2",
-      "image": "scenes/05-phone.jpg"
+      "image": "scenes/05-phone.jpg",
+      "audio": "voice/04.mp3"
     },
     {
       "text": "The light said room six.",
-      "image": "scenes/05-phone.jpg"
+      "image": "scenes/05-phone.jpg",
+      "audio": "voice/05.mp3"
     },
     {
       "text": "Maya. You left me here.",
@@ -55,19 +60,22 @@
     },
     {
       "text": "I never told anyone here my name.",
-      "image": "scenes/07-maya-realize.jpg"
+      "image": "scenes/07-maya-realize.jpg",
+      "audio": "voice/07.mp3"
     },
     {
       "text": "Then the key to room six fell off its hook.",
       "sfx": "thud",
       "image": "scenes/08-key.jpg",
-      "clip": "clips/08-key.mp4"
+      "clip": "clips/08-key.mp4",
+      "audio": "voice/08.mp3"
     },
     {
       "text": "And the door behind me creaked open.",
       "sfx": "creak",
       "image": "scenes/09-door.jpg",
-      "clip": "clips/09-door.mp4"
+      "clip": "clips/09-door.mp4",
+      "audio": "voice/09.mp3"
     }
   ],
   "assets": {
@@ -88,6 +96,11 @@
       "08-key": "6d65eff5-ef58-48ad-b8c8-966f2561a22a",
       "09-door": "87a9300f-65d3-42b1-bb13-d8fe4c933032"
     },
-    "note": "clips/*.mp4 are not committed; re-download them from Higgsfield by job id"
+    "note": "clips/*.mp4 are not committed; re-download them from Higgsfield by job id",
+    "narrator_voice": {
+      "engine": "elevenlabs via Higgsfield text2speech_v2",
+      "voice_id": "731b4ffe-e95e-59f4-8c00-81608936091f",
+      "name": "Ainsley"
+    }
   }
 }

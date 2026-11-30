@@ -25,6 +25,11 @@
       "reference_image": {
         "file": "characters/maya.jpg",
         "higgsfield_job": "8dd5ced2-b71a-4d31-8f2e-3796a06ebb34"
+      },
+      "tts": {
+        "engine": "elevenlabs",
+        "higgsfield_voice_id": "731b4ffe-e95e-59f4-8c00-81608936091f",
+        "name": "Ainsley"
       }
     },
     "hale": {
@@ -83,7 +88,7 @@
       "part": 1,
       "status": "built (3D, not uploaded)",
       "youtube_id": null,
-      "seconds": 43.7
+      "seconds": 45.2
     },
     {
       "part": 2,

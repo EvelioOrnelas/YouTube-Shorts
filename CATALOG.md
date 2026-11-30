@@ -24,5 +24,5 @@ Status: **in_progress** · Parts: 2 · Production: route B: AI 3D stills (Higgsf
 
 | Part | Status | Length | YouTube | Video file |
 |---|---|---|---|---|
-| 1 [script](stories/0002-pinewood-motel/part-1/script.json) | 🎬 built (3D, not uploaded) | 43.7s | — | [mp4](https://github.com/EvelioOrnelas/YouTube-Shorts/blob/videos/0002-pinewood-motel/part-1.mp4) |
+| 1 [script](stories/0002-pinewood-motel/part-1/script.json) | 🎬 built (3D, not uploaded) | 45.2s | — | [mp4](https://github.com/EvelioOrnelas/YouTube-Shorts/blob/videos/0002-pinewood-motel/part-1.mp4) |
 | 2  | 📝 outlined | — | — | — |

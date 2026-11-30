@@ -584,7 +584,13 @@ def main(story_path, out_dir):
         v = narrator if who in ("narrator", narrator_key) else {**DEFAULT_NARRATOR, **cast.get(who, {})}
         v = {**v, **ln.get("voice_fx", {})}
         raw, wavp = f"{tmp}/r{i}.wav", f"{tmp}/v{i}.wav"
-        tts_line(ln["text"], v, raw, wavp); a = read_wav(wavp)
+        if ln.get("audio"):  # pre-generated voice (e.g. ElevenLabs): light room tone + loudness match
+            sh(["ffmpeg", "-y", "-i", asset(ln["audio"]), "-af",
+                "silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse,"
+                "aecho=0.8:0.4:50|110:0.12|0.06,highpass=f=70,loudnorm=I=-16:TP=-1.5", "-ac", "1", "-ar", str(SR), wavp])
+        else:
+            tts_line(ln["text"], v, raw, wavp)
+        a = read_wav(wavp)
         if ln.get("recap"):
             a = a * 0.85
         dur = len(a) / SR; start = t + ln.get("pre", 0)
