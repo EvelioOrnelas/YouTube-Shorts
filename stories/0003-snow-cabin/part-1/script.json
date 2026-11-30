@@ -24,47 +24,56 @@
   "lines": [
     {
       "text": "My grandpa had one rule for his cabin, and he made me repeat it.",
-      "image": "scenes/01-cabin.jpg"
+      "image": "scenes/01-cabin.jpg",
+      "audio": "voice/00.mp3"
     },
     {
       "text": "If you see footprints leaving this cabin, and none coming in, lock the door. Don't let anyone in. Not even me.",
       "speaker": "walt",
       "clip": "clips/02-walt-rule.mp4",
-      "image": "scenes/02-walt-rule.jpg"
+      "image": "scenes/02-walt-rule.jpg",
+      "audio": "voice/01.mp3"
     },
     {
       "text": "Then he drove to town before the blizzard hit.",
-      "image": "scenes/03-truck-leaves.jpg"
+      "image": "scenes/03-truck-leaves.jpg",
+      "audio": "voice/02.mp3"
     },
     {
       "text": "That night, the bedroom floor creaked. Old cabin, I told myself.",
       "sfx": "creak",
       "note": "hidden clue: pays off at the end of Part 2",
-      "image": "scenes/04-bedroom-door.jpg"
+      "image": "scenes/04-bedroom-door.jpg",
+      "audio": "voice/03.mp3"
     },
     {
       "text": "At midnight the snow stopped, and I looked outside.",
-      "image": "scenes/05-window.jpg"
+      "image": "scenes/05-window.jpg",
+      "audio": "voice/04.mp3"
     },
     {
       "text": "One set of bare footprints led from my door into the trees.",
       "clip": "clips/06-footprints.mp4",
-      "image": "scenes/06-footprints.jpg"
+      "image": "scenes/06-footprints.jpg",
+      "audio": "voice/05.mp3"
     },
     {
       "text": "Nothing had come in.",
-      "image": "scenes/06-footprints.jpg"
+      "image": "scenes/06-footprints.jpg",
+      "audio": "voice/06.mp3"
     },
     {
       "text": "Nora, the truck slid off the road. Let me in, it's freezing.",
       "speaker": "walt",
       "sfx": "knock",
       "note": "actually the Copy in Walt's exact voice; caption as Grandpa",
-      "image": "scenes/07-door-knock.jpg"
+      "image": "scenes/07-door-knock.jpg",
+      "audio": "voice/07.mp3"
     },
     {
       "text": "Then my phone lit up. Grandpa.",
-      "image": "scenes/08-phone.jpg"
+      "image": "scenes/08-phone.jpg",
+      "audio": "voice/08.mp3"
     },
     {
       "text": "Roads are closed. I'm still in town. You okay?",
@@ -72,14 +81,40 @@
       "voice_fx": {
         "phone": true
       },
-      "image": "scenes/08-phone.jpg"
+      "image": "scenes/08-phone.jpg",
+      "audio": "voice/09.mp3"
     },
     {
       "text": "Nora... that's not me on the phone.",
       "speaker": "walt",
       "clip": "clips/09-door-close.mp4",
       "note": "cliffhanger, the Copy in Walt's voice; hard cut to black, no end card",
-      "image": "scenes/09-door-close.jpg"
+      "image": "scenes/09-door-close.jpg",
+      "audio": "voice/10.mp3"
     }
-  ]
+  ],
+  "assets": {
+    "higgsfield_project": "eecc655a-bff4-4df3-932b-c95fcf8f3e4d",
+    "images": {
+      "01-cabin": "20929232-3a56-476b-9734-ea89bbe836f0",
+      "02-walt-rule": "1f005773-1c8c-4480-9c03-324822d3fae7",
+      "03-truck-leaves": "ef3934c0-a8ff-4f18-9562-f365ae4a65b3",
+      "04-bedroom-door": "9294a047-4d95-4e2a-8791-c713ed5d4078",
+      "05-window": "2ab5c4d5-fea9-4452-812b-9824b00b084d",
+      "06-footprints": "269bb144-f081-4a40-853b-5cc66cfee4be",
+      "07-door-knock": "391e87a8-d827-4b3a-8510-bf539a533058",
+      "08-phone": "3859595f-eeac-4130-a8aa-ae7091cf561d",
+      "09-door-close": "36adecbd-8153-46f2-aaa3-4096e1ba0c60"
+    },
+    "clips": {
+      "02-walt-rule": "5ce33463-2abe-455d-b113-53bf78209d1a",
+      "06-footprints": "ff58da09-e899-4381-9bf6-9b96ae9db528",
+      "09-door-close": "8fa09f4e-2e37-4267-8388-9ee3c1cc68dc"
+    },
+    "voices": {
+      "narrator": "Ainsley 731b4ffe-e95e-59f4-8c00-81608936091f",
+      "walt_and_copy": "Gideon 1ad38ba4-9cc4-4f2f-9fde-b0fefdf67ae5"
+    },
+    "note": "clips/*.mp4 are not committed; re-download from Higgsfield by job id"
+  }
 }

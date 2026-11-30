@@ -17,7 +17,7 @@ BW, BH = int(W * 1.15), int(H * 1.15)
 FONT_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 FONT_SERIF = "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"
 GAP, TAIL_HOLD, ENDCARD = 0.35, 0.9, 2.8
-SFX_LEN = {"knock": 0.62, "ring": 1.6, "creak": 1.4, "thud": 0.8, "whisper": 1.2, "sting": 1.2}
+SFX_LEN = {"scratch": 1.7, "knock": 0.62, "ring": 1.6, "creak": 1.4, "thud": 0.8, "whisper": 1.2, "sting": 1.2}
 
 
 def sh(cmd):
@@ -102,7 +102,17 @@ def sfx_sting(rng):  # low boom + rising shriek for the cliffhanger cut
     return (boom * 0.9 + shriek)
 
 
-SFX = {"knock": sfx_knock, "ring": sfx_ring, "creak": sfx_creak, "thud": sfx_thud, "whisper": sfx_whisper, "sting": sfx_sting}
+def sfx_scratch(rng):  # nails dragged down wood: gritty filtered noise bursts
+    t = env_t(1.6); n = rng.standard_normal(len(t))
+    n = n - np.convolve(n, np.ones(12) / 12, mode="same")
+    strokes = np.zeros_like(t)
+    for st in (0.0, 0.45, 0.95):
+        m = (t >= st) & (t < st + 0.38); tt = t[m] - st
+        strokes[m] = np.sin(np.pi * tt / 0.38) * (0.6 + 0.4 * np.sign(np.sin(2 * np.pi * 38 * tt)))
+    return n * strokes * 0.22
+
+
+SFX = {"scratch": sfx_scratch, "knock": sfx_knock, "ring": sfx_ring, "creak": sfx_creak, "thud": sfx_thud, "whisper": sfx_whisper, "sting": sfx_sting}
 
 
 def parse_sfx(s):
@@ -585,9 +595,16 @@ def main(story_path, out_dir):
         v = {**v, **ln.get("voice_fx", {})}
         raw, wavp = f"{tmp}/r{i}.wav", f"{tmp}/v{i}.wav"
         if ln.get("audio"):  # pre-generated voice (e.g. ElevenLabs): light room tone + loudness match
-            sh(["ffmpeg", "-y", "-i", asset(ln["audio"]), "-af",
-                "silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse,"
-                "aecho=0.8:0.4:50|110:0.12|0.06,highpass=f=70,loudnorm=I=-16:TP=-1.5", "-ac", "1", "-ar", str(SR), wavp])
+            fx = ln.get("voice_fx", {}); chain = ("silenceremove=start_periods=1:start_threshold=-50dB,areverse,"
+                                                 "silenceremove=start_periods=1:start_threshold=-50dB,areverse,aresample=44100")
+            if fx.get("pitch"):
+                pv = float(fx["pitch"]); chain += f",asetrate=44100*{pv},aresample=44100,atempo={min(2.0, max(0.5, 1 / pv)):.4f}"
+            if fx.get("phone"):
+                chain += ",highpass=f=400,lowpass=f=3200,acrusher=bits=10:mix=0.25"
+            if fx.get("whisper"):
+                chain += ",highpass=f=300,lowpass=f=6500"
+            chain += f",aecho=0.8:0.4:50|110:{0.3 if fx.get('wet') else 0.12}|0.06,highpass=f=70,loudnorm=I=-16:TP=-1.5"
+            sh(["ffmpeg", "-y", "-i", asset(ln["audio"]), "-af", chain, "-ac", "1", "-ar", str(SR), wavp])
         else:
             tts_line(ln["text"], v, raw, wavp)
         a = read_wav(wavp)

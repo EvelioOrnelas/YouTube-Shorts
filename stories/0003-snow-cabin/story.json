@@ -2,7 +2,7 @@
   "id": "0003",
   "slug": "snow-cabin",
   "title": "The Snow Cabin",
-  "status": "in_progress",
+  "status": "complete",
   "total_parts": 2,
   "logline": "Nora house-sits her grandpa's cabin in a blizzard. His one rule: if footprints leave the cabin and none come in, let no one in. Not even him.",
   "narrator": "nora",
@@ -19,9 +19,13 @@
       "role": "Narrator and lead. 20s, level-headed, house-sitting her grandpa's mountain cabin. Female narrator voice.",
       "reference_image": {
         "file": "characters/nora.jpg",
-        "higgsfield_job": null
+        "higgsfield_job": "e58d0035-f8cb-48c0-9b27-c139a93a5544"
       },
-      "tts": null
+      "tts": {
+        "engine": "elevenlabs",
+        "higgsfield_voice_id": "731b4ffe-e95e-59f4-8c00-81608936091f",
+        "name": "Ainsley"
+      }
     },
     "walt": {
       "name": "Grandpa",
@@ -34,9 +38,13 @@
       "role": "Grandpa Walt. Gruff, warm old-timer. Gives the rule. The real one is only ever heard on the phone.",
       "reference_image": {
         "file": "characters/walt.jpg",
-        "higgsfield_job": null
+        "higgsfield_job": "b345837d-5700-4cb8-ab70-8f40e464a524"
       },
-      "tts": null
+      "tts": {
+        "engine": "elevenlabs",
+        "higgsfield_voice_id": "1ad38ba4-9cc4-4f2f-9fde-b0fefdf67ae5",
+        "name": "Gideon"
+      }
     },
     "copy": {
       "name": "???",
@@ -50,7 +58,7 @@
       "role": "The Copy. Lives in the cabin and copies voices exactly. In Part 1 it speaks in Walt's voice at the door (caption as Grandpa, so the viewer can't tell). In Part 2 its voice slips deeper, and the second Copy speaks in Nora's exact voice. Never shown until the final line of Part 2, and then only as a shape in the bedroom doorway.",
       "reference_image": {
         "file": "characters/copy.jpg",
-        "higgsfield_job": null
+        "higgsfield_job": "2b5bf4b0-295c-49be-98c3-24a4c9cba795"
       }
     }
   },
@@ -70,13 +78,17 @@
   "parts": [
     {
       "part": 1,
-      "status": "written",
-      "youtube_id": null
+      "status": "uploaded (private)",
+      "youtube_id": "lzfr8cV9qPM",
+      "seconds": 50.6
     },
     {
       "part": 2,
-      "status": "written",
-      "youtube_id": null
+      "status": "uploaded (private)",
+      "youtube_id": "JXcLYI-27Eg",
+      "seconds": 54.1
     }
-  ]
+  ],
+  "higgsfield_project": "eecc655a-bff4-4df3-932b-c95fcf8f3e4d",
+  "youtube_playlist_id": "PLTUA7bv9U5Ek"
 }

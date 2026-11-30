@@ -7,7 +7,7 @@
     "total_parts": 2
   },
   "youtube_title": "Two Grandpas Called. Only One Was Real (Pt 2)",
-  "description": "One Grandpa was at my door. One was on my phone. Each said the other was lying, and the footprints in the snow knew which.\n\nWatch Part 1 first: https://www.youtube.com/watch?v=PART1_ID\n\n#scarystories #horrorstories #shorts",
+  "description": "One Grandpa was at my door. One was on my phone. Each said the other was lying, and the footprints in the snow knew which.\n\nWatch Part 1 first: https://www.youtube.com/watch?v=lzfr8cV9qPM\n\n#scarystories #horrorstories #shorts",
   "tags": [
     "scary stories",
     "horror stories",
@@ -26,39 +26,47 @@
       "text": "Grandpa was at my door, and on my phone, and each said the other was lying.",
       "recap": true,
       "note": "reuse Part 1 stills 07-door-knock / 08-phone for the recap",
-      "image": "scenes/p1-recap.jpg"
+      "image": "scenes/p1-recap.jpg",
+      "audio": "voice/00.mp3"
     },
     {
       "text": "I shined my flashlight on the snow.",
-      "image": "scenes/01-flashlight.jpg"
+      "image": "scenes/01-flashlight.jpg",
+      "audio": "voice/01.mp3"
     },
     {
       "text": "The footprints that left my cabin went into the trees... then curved back, straight to my front door.",
       "clip": "clips/02-prints-curve.mp4",
-      "image": "scenes/02-prints-curve.jpg"
+      "image": "scenes/02-prints-curve.jpg",
+      "audio": "voice/02.mp3"
     },
     {
       "text": "Bare feet. In a blizzard.",
-      "image": "scenes/03-bare-print.jpg"
+      "image": "scenes/03-bare-print.jpg",
+      "audio": "voice/03.mp3"
     },
     {
       "text": "Whatever crept out of my cabin was the thing knocking.",
-      "image": "scenes/04-nora-realize.jpg"
+      "image": "scenes/04-nora-realize.jpg",
+      "audio": "voice/04.mp3"
     },
     {
       "text": "Open the door, Nora.",
       "speaker": "copy",
       "voice_fx": {
-        "pitch": 0.8
+        "pitch": 0.8,
+        "wet": true
       },
       "note": "Walt's voice slipping deeper and wrong",
-      "image": "scenes/05-door-handle.jpg"
+      "image": "scenes/05-door-handle.jpg",
+      "audio": "voice/05.mp3"
     },
     {
       "text": "I didn't. It scratched at the wood... then nothing.",
       "sfx": "scratch",
       "clip": "clips/06-scratches.mp4",
-      "image": "scenes/06-scratches.jpg"
+      "image": "scenes/06-scratches.jpg",
+      "audio": "voice/06.mp3"
     },
     {
       "text": "Good girl. It can't come in unless you open it. But Nora... there were always two of them.",
@@ -66,19 +74,48 @@
       "voice_fx": {
         "phone": true
       },
-      "image": "scenes/07-phone-dark.jpg"
+      "image": "scenes/07-phone-dark.jpg",
+      "audio": "voice/07.mp3"
     },
     {
       "text": "Behind me, the bedroom floor creaked.",
       "sfx": "creak",
-      "image": "scenes/08-bedroom-door.jpg"
+      "image": "scenes/08-bedroom-door.jpg",
+      "audio": "voice/08.mp3"
     },
     {
       "text": "Nora? Who are you talking to?",
       "speaker": "copy",
       "clip": "clips/09-bedroom-shape.mp4",
       "note": "spoken in Nora's exact voice; final twist, hard cut to black",
-      "image": "scenes/09-bedroom-shape.jpg"
+      "image": "scenes/09-bedroom-shape.jpg",
+      "audio": "voice/09.mp3"
     }
-  ]
+  ],
+  "assets": {
+    "higgsfield_project": "eecc655a-bff4-4df3-932b-c95fcf8f3e4d",
+    "images": {
+      "p1-recap": "391e87a8-d827-4b3a-8510-bf539a533058",
+      "01-flashlight": "c56ccfb1-66bf-491f-bed6-0ff296a65ce8",
+      "02-prints-curve": "2d297e79-8363-4160-9fdc-4a4d9d654a64",
+      "03-bare-print": "a04411cf-a0aa-4e90-9e76-3425368544bc",
+      "04-nora-realize": "cc9327fb-0455-4633-8c4b-91bed6e66120",
+      "05-door-handle": "420ba608-797d-443d-8c5d-0caabd4e41b9",
+      "06-scratches": "bfc33992-5d9c-4cb3-b396-8f8dabfeaae7",
+      "07-phone-dark": "8e29fd7e-109d-4250-b41d-01514c10e73c",
+      "08-bedroom-door": "9294a047-4d95-4e2a-8791-c713ed5d4078",
+      "09-bedroom-shape": "b9eb0d4b-9810-41f9-9afb-934ddd419c5d"
+    },
+    "clips": {
+      "02-prints-curve": "e4c9b0ef-4610-4346-9787-baeef69d1277",
+      "06-scratches": "00252c1c-4e79-4a06-b0eb-f4f0977ed710",
+      "09-bedroom-shape": "ba35f98a-92dd-4e79-b11a-305a996155c8"
+    },
+    "voices": {
+      "narrator": "Ainsley",
+      "walt_and_copy": "Gideon (line 5 pitched 0.8)",
+      "final_copy_line": "Ainsley (Nora's exact voice)"
+    },
+    "note": "clips/*.mp4 are not committed; re-download from Higgsfield by job id"
+  }
 }
