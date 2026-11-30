@@ -6,15 +6,18 @@
     "part": 2,
     "total_parts": 2
   },
-  "youtube_title": "What Was In Room 6 (Part 2) #shorts #scarystories",
-  "description": "Room 6 called her by name. The guest book explains why.\n\nPart 1 is on the channel.\n\n#scarystories #horrorstories #shorts #creepy #series",
+  "youtube_title": "The Motel Kept One of Us. It Wanted Me (Pt 2)",
+  "description": "Mr. Hale finally showed me the guest book. Room 6's last guests checked in in 1996, and only one of them ever checked out.\n\nWatch Part 1 first: https://www.youtube.com/watch?v=DtuzwYhlpYc\n\n#scarystories #horrorstories #shorts",
   "tags": [
+    "motel horror story",
+    "haunted motel",
+    "room 6",
+    "pinewood motel",
+    "guest book horror",
+    "night shift horror",
+    "scary story part 2",
     "scary stories",
-    "horror stories",
-    "creepy",
-    "shorts",
-    "horror series",
-    "pinewood motel"
+    "horror stories"
   ],
   "lines": [
     {
@@ -112,5 +115,7 @@
       "hale": "Arthur 30fc8796-ceb6-4a66-b3a7-4a145ef7f346"
     },
     "note": "clips/*.mp4 are not committed; re-download them from Higgsfield by job id"
-  }
+  },
+  "pinned_comment": "Who was really calling from Room 6? 👀",
+  "playlist": "The Pinewood Motel"
 }
