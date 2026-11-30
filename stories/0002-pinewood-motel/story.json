@@ -98,8 +98,9 @@
     },
     {
       "part": 2,
-      "status": "outlined",
-      "youtube_id": null
+      "status": "built (3D, not uploaded)",
+      "youtube_id": null,
+      "seconds": 55.1
     }
   ]
 }
