@@ -34,4 +34,4 @@ Every `script.json` carries `youtube_title`, `description`, `tags`, `pinned_comm
 18. **Tags:** 8–10, specific to the story (setting, threat, story name) plus `scary stories`, `horror stories`. Don't tag `shorts`.
 19. **Pinned comment:** one question about the mystery that invites a guess, ending with 👀. The owner pins it after publishing.
 20. **Playlist:** every multi-part story gets a playlist named after the story, with parts in order. Once Part 2 is up, set Part 1's "Related video" to Part 2.
-21. **Upload settings:** Not made for kids · Category: Entertainment · AI disclosure ("altered or synthetic"): **No** for the stylized 3D look, since YouTube doesn't require it for animated content. Answer **Yes** if a video ever uses photorealistic people or places.
+21. **Upload settings:** Not made for kids · Category: Entertainment (`category_id` 24) · AI disclosure ("altered or synthetic"): **No** for the stylized 3D look, since YouTube doesn't require it for animated content. Answer **Yes** if a video ever uses photorealistic people or places.

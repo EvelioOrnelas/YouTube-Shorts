@@ -45,8 +45,13 @@ The `videos` branch holds only recent videos and gets rewritten when it's cleane
 3. Write `part-<N>/script.json` following `RULES.md`.
 4. Generate the scene pictures and the 2–3 key clips in Higgsfield, after quoting the cost and getting an OK.
 5. Run `bash engine/setup.sh` (first time only), then `python3 engine/build.py stories/<NNNN-slug>/part-<N>/script.json out/`.
-6. Watch it. Copy the result to the `videos` branch as `<NNNN-slug>/part-<N>.mp4`, then upload to YouTube as **private**.
-7. Set the part's status and `youtube_id` in `story.json`, run `python3 engine/catalog.py`, and commit.
+6. Watch it. Copy the result to the `videos` branch as `<NNNN-slug>/part-<N>.mp4`, then upload to YouTube with Zapier's **Upload Video** action, using these settings every time:
+   - `title`, `description`, `tags` from `script.json`
+   - `privacy_status`: `private` · `notify_subscribers`: `false` · `made_for_kids`: `false`
+   - `category_id`: `24` (Entertainment). If this is left blank, YouTube files the video under Sports.
+   - `default_language` and `default_audio_language`: `en`
+7. Add the video to the story's playlist (`youtube_playlist_id` in `story.json`). For a new multi-part story, create the playlist first, as private.
+8. Set the part's status and `youtube_id` in `story.json`, run `python3 engine/catalog.py`, and commit.
 
 New stories get the next number: `0003-<slug>`, `0004-<slug>`, and so on.
 
@@ -57,7 +62,7 @@ New stories get the next number: `0003-<slug>`, `0004-<slug>`, and so on.
   "id": "0002-2",
   "title": "The Pinewood Motel, Part 2",
   "series": {"name": "The Pinewood Motel", "part": 2, "total_parts": 5},
-  "youtube_title": "Room 6 Knew Her Name (Part 2) #shorts #scarystories",
+  "youtube_title": "Room 6 Knew Her Name (Pt 2)",
   "description": "...\n\n#scarystories #horrorstories #shorts #creepy #series",
   "tags": ["scary stories", "horror stories", "creepy", "shorts", "horror series"],
   "lines": [
