@@ -1,0 +1,82 @@
+{
+  "id": "0003",
+  "slug": "snow-cabin",
+  "title": "The Snow Cabin",
+  "status": "in_progress",
+  "total_parts": 2,
+  "logline": "Nora house-sits her grandpa's cabin in a blizzard. His one rule: if footprints leave the cabin and none come in, let no one in. Not even him.",
+  "narrator": "nora",
+  "production": "route B: AI 3D stills (Higgsfield) animated locally + 2-3 AI video clips at key beats",
+  "cast": {
+    "nora": {
+      "name": "Nora",
+      "figure": "woman",
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "role": "Narrator and lead. 20s, level-headed, house-sitting her grandpa's mountain cabin. Female narrator voice.",
+      "reference_image": {
+        "file": "characters/nora.jpg",
+        "higgsfield_job": null
+      },
+      "tts": null
+    },
+    "walt": {
+      "name": "Grandpa",
+      "figure": "old_man",
+      "color": [
+        235,
+        185,
+        95
+      ],
+      "role": "Grandpa Walt. Gruff, warm old-timer. Gives the rule. The real one is only ever heard on the phone.",
+      "reference_image": {
+        "file": "characters/walt.jpg",
+        "higgsfield_job": null
+      },
+      "tts": null
+    },
+    "copy": {
+      "name": "???",
+      "figure": "figure",
+      "eyes": true,
+      "color": [
+        160,
+        205,
+        255
+      ],
+      "role": "The Copy. Lives in the cabin and copies voices exactly. In Part 1 it speaks in Walt's voice at the door (caption as Grandpa, so the viewer can't tell). In Part 2 its voice slips deeper, and the second Copy speaks in Nora's exact voice. Never shown until the final line of Part 2, and then only as a shape in the bedroom doorway.",
+      "reference_image": {
+        "file": "characters/copy.jpg",
+        "higgsfield_job": null
+      }
+    }
+  },
+  "outline": [
+    {
+      "part": 1,
+      "beats": "Grandpa's rule, then he leaves before the blizzard. Hidden clue: the bedroom floor creaks ('old cabin'). Midnight: one set of bare footprints leads from the door into the trees, none coming in. Knock: Grandpa's voice at the door asking to be let in. Phone: the real Grandpa says he's still in town.",
+      "cliffhanger": "Voice at the door: 'Nora... that's not me on the phone.'"
+    },
+    {
+      "part": 2,
+      "beats": "Recap. Flashlight on the snow: the bare prints that left the cabin curve back to the front door. Bare feet in a blizzard, so the thing at the door is what crept out of the cabin. Its voice slips: 'Open the door, Nora.' She doesn't; scratching, then silence. Grandpa on the phone: it can't come in unless you open it, but there were always two of them. The bedroom floor creaks (pays off Part 1's clue).",
+      "cliffhanger": "A voice exactly like Nora's, from the bedroom: 'Nora? Who are you talking to?'"
+    }
+  ],
+  "story_logic": "Part 1 plants the rule and the clue: something walked OUT without ever walking IN, so it was already inside, and the creak was real. Part 2 uses the bare footprints to prove the door Grandpa is fake, and the creak sets up the second Copy.",
+  "parts": [
+    {
+      "part": 1,
+      "status": "written",
+      "youtube_id": null
+    },
+    {
+      "part": 2,
+      "status": "written",
+      "youtube_id": null
+    }
+  ]
+}

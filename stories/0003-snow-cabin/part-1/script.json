@@ -1,0 +1,85 @@
+{
+  "id": "0003-1",
+  "title": "The Snow Cabin, Part 1",
+  "series": {
+    "name": "The Snow Cabin",
+    "part": 1,
+    "total_parts": 2
+  },
+  "youtube_title": "Don't Let Anyone In. Not Even Grandpa (Pt 1)",
+  "description": "Grandpa left me alone at his cabin with one rule: if footprints leave the cabin and none come in, don't let anyone in. Not even him. Then someone knocked.\n\nPart 2 is next. Follow so you don't miss it.\n\n#scarystories #horrorstories #shorts",
+  "tags": [
+    "scary stories",
+    "horror stories",
+    "cabin horror story",
+    "snow cabin",
+    "footprints in the snow",
+    "grandpa horror story",
+    "blizzard horror",
+    "horror series",
+    "scary story part 1"
+  ],
+  "pinned_comment": "Which Grandpa is the real one? 👀",
+  "playlist": "The Snow Cabin",
+  "lines": [
+    {
+      "text": "My grandpa had one rule for his cabin, and he made me repeat it.",
+      "image": "scenes/01-cabin.jpg"
+    },
+    {
+      "text": "If you see footprints leaving this cabin, and none coming in, lock the door. Don't let anyone in. Not even me.",
+      "speaker": "walt",
+      "clip": "clips/02-walt-rule.mp4",
+      "image": "scenes/02-walt-rule.jpg"
+    },
+    {
+      "text": "Then he drove to town before the blizzard hit.",
+      "image": "scenes/03-truck-leaves.jpg"
+    },
+    {
+      "text": "That night, the bedroom floor creaked. Old cabin, I told myself.",
+      "sfx": "creak",
+      "note": "hidden clue: pays off at the end of Part 2",
+      "image": "scenes/04-bedroom-door.jpg"
+    },
+    {
+      "text": "At midnight the snow stopped, and I looked outside.",
+      "image": "scenes/05-window.jpg"
+    },
+    {
+      "text": "One set of bare footprints led from my door into the trees.",
+      "clip": "clips/06-footprints.mp4",
+      "image": "scenes/06-footprints.jpg"
+    },
+    {
+      "text": "Nothing had come in.",
+      "image": "scenes/06-footprints.jpg"
+    },
+    {
+      "text": "Nora, the truck slid off the road. Let me in, it's freezing.",
+      "speaker": "walt",
+      "sfx": "knock",
+      "note": "actually the Copy in Walt's exact voice; caption as Grandpa",
+      "image": "scenes/07-door-knock.jpg"
+    },
+    {
+      "text": "Then my phone lit up. Grandpa.",
+      "image": "scenes/08-phone.jpg"
+    },
+    {
+      "text": "Roads are closed. I'm still in town. You okay?",
+      "speaker": "walt",
+      "voice_fx": {
+        "phone": true
+      },
+      "image": "scenes/08-phone.jpg"
+    },
+    {
+      "text": "Nora... that's not me on the phone.",
+      "speaker": "walt",
+      "clip": "clips/09-door-close.mp4",
+      "note": "cliffhanger, the Copy in Walt's voice; hard cut to black, no end card",
+      "image": "scenes/09-door-close.jpg"
+    }
+  ]
+}

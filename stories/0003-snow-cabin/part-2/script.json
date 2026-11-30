@@ -1,0 +1,84 @@
+{
+  "id": "0003-2",
+  "title": "The Snow Cabin, Part 2",
+  "series": {
+    "name": "The Snow Cabin",
+    "part": 2,
+    "total_parts": 2
+  },
+  "youtube_title": "Two Grandpas Called. Only One Was Real (Pt 2)",
+  "description": "One Grandpa was at my door. One was on my phone. Each said the other was lying, and the footprints in the snow knew which.\n\nWatch Part 1 first: https://www.youtube.com/watch?v=PART1_ID\n\n#scarystories #horrorstories #shorts",
+  "tags": [
+    "scary stories",
+    "horror stories",
+    "cabin horror story",
+    "snow cabin",
+    "footprints in the snow",
+    "grandpa horror story",
+    "doppelganger horror",
+    "horror series",
+    "scary story part 2"
+  ],
+  "pinned_comment": "So who's been in the bedroom this whole time? 👀",
+  "playlist": "The Snow Cabin",
+  "lines": [
+    {
+      "text": "Grandpa was at my door, and on my phone, and each said the other was lying.",
+      "recap": true,
+      "note": "reuse Part 1 stills 07-door-knock / 08-phone for the recap",
+      "image": "scenes/p1-recap.jpg"
+    },
+    {
+      "text": "I shined my flashlight on the snow.",
+      "image": "scenes/01-flashlight.jpg"
+    },
+    {
+      "text": "The footprints that left my cabin went into the trees... then curved back, straight to my front door.",
+      "clip": "clips/02-prints-curve.mp4",
+      "image": "scenes/02-prints-curve.jpg"
+    },
+    {
+      "text": "Bare feet. In a blizzard.",
+      "image": "scenes/03-bare-print.jpg"
+    },
+    {
+      "text": "Whatever crept out of my cabin was the thing knocking.",
+      "image": "scenes/04-nora-realize.jpg"
+    },
+    {
+      "text": "Open the door, Nora.",
+      "speaker": "copy",
+      "voice_fx": {
+        "pitch": 0.8
+      },
+      "note": "Walt's voice slipping deeper and wrong",
+      "image": "scenes/05-door-handle.jpg"
+    },
+    {
+      "text": "I didn't. It scratched at the wood... then nothing.",
+      "sfx": "scratch",
+      "clip": "clips/06-scratches.mp4",
+      "image": "scenes/06-scratches.jpg"
+    },
+    {
+      "text": "Good girl. It can't come in unless you open it. But Nora... there were always two of them.",
+      "speaker": "walt",
+      "voice_fx": {
+        "phone": true
+      },
+      "image": "scenes/07-phone-dark.jpg"
+    },
+    {
+      "text": "Behind me, the bedroom floor creaked.",
+      "sfx": "creak",
+      "image": "scenes/08-bedroom-door.jpg"
+    },
+    {
+      "text": "Nora? Who are you talking to?",
+      "speaker": "copy",
+      "clip": "clips/09-bedroom-shape.mp4",
+      "note": "spoken in Nora's exact voice; final twist, hard cut to black",
+      "image": "scenes/09-bedroom-shape.jpg"
+    }
+  ]
+}

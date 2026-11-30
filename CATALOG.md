@@ -26,3 +26,14 @@ Status: **in_progress** · Parts: 2 · Production: route B: AI 3D stills (Higgsf
 |---|---|---|---|---|
 | 1 [script](stories/0002-pinewood-motel/part-1/script.json) | 🔒 uploaded (private) | 44.9s | [watch](https://www.youtube.com/watch?v=DtuzwYhlpYc) | [mp4](https://github.com/EvelioOrnelas/YouTube-Shorts/blob/videos/0002-pinewood-motel/part-1.mp4) |
 | 2  | 📝 outlined | — | — | — |
+
+## 0003 · The Snow Cabin
+
+Nora house-sits her grandpa's cabin in a blizzard. His one rule: if footprints leave the cabin and none come in, let no one in. Not even him.
+
+Status: **in_progress** · Parts: 2 · Production: route B: AI 3D stills (Higgsfield) animated locally + 2-3 AI video clips at key beats
+
+| Part | Status | Length | YouTube | Video file |
+|---|---|---|---|---|
+| 1 [script](stories/0003-snow-cabin/part-1/script.json) | ✍️ written | — | — | — |
+| 2 [script](stories/0003-snow-cabin/part-2/script.json) | ✍️ written | — | — | — |
