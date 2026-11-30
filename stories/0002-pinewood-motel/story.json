@@ -23,7 +23,7 @@
       ],
       "role": "Narrator and lead. 20s, new night clerk, practical, scared but stubborn.",
       "reference_image": {
-        "file": "characters/maya.png",
+        "file": "characters/maya.jpg",
         "higgsfield_job": "8dd5ced2-b71a-4d31-8f2e-3796a06ebb34"
       }
     },
@@ -41,8 +41,8 @@
       ],
       "role": "Elderly owner. Gives the rule. Knows more than he says.",
       "reference_image": {
-        "file": "characters/hale.png",
-        "higgsfield_job": "805bc2a7-8da2-4f95-a73b-5fd13f04ca37"
+        "file": "characters/hale.jpg",
+        "higgsfield_job": "2bbaac3d-e508-4ef0-97bc-4caace9b22fd"
       }
     },
     "room6": {
@@ -61,7 +61,7 @@
       ],
       "role": "The voice from Room 6. Soft, patient, knows Maya. Revealed in Part 2: Maya's mother.",
       "reference_image": {
-        "file": "characters/room6.png",
+        "file": "characters/room6.jpg",
         "higgsfield_job": "9cffad46-c31a-4066-aa4e-e7ee73d0e64a"
       }
     }

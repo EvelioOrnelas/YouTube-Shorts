@@ -1,5 +1,5 @@
 {
-  "id": "01",
+  "id": "0002-1",
   "title": "The Pinewood Motel, Part 1",
   "series": {
     "name": "The Pinewood Motel",
@@ -19,53 +19,30 @@
   "lines": [
     {
       "text": "I took the night shift at the Pinewood Motel because nobody else would.",
-      "scene": "motel",
-      "chars": [
-        {
-          "who": "maya",
-          "x": 0.3,
-          "scale": 0.9
-        }
-      ]
+      "image": "scenes/01-motel.jpg"
     },
     {
       "text": "On my first night, the owner gave me one rule.",
-      "scene": "desk",
-      "chars": [
-        {
-          "who": "hale",
-          "x": 0.72,
-          "scale": 0.78
-        }
-      ]
+      "image": "scenes/02-desk-hale.jpg"
     },
     {
       "text": "Room six is never rented. Whatever you hear, you do not open it.",
       "speaker": "hale",
-      "scene": "desk",
-      "chars": [
-        {
-          "who": "hale",
-          "x": 0.72,
-          "scale": 0.78
-        }
-      ]
+      "image": "scenes/03-hale-warning.jpg",
+      "clip": "clips/03-hale-warning.mp4"
     },
     {
       "text": "Room six had been empty for thirty years.",
-      "scene": "walkway",
-      "label": "6"
+      "image": "scenes/04-walkway.jpg"
     },
     {
       "text": "At two a.m., the desk phone rang.",
-      "scene": "desk",
-      "phone_light": true,
-      "sfx": "ring2"
+      "sfx": "ring2",
+      "image": "scenes/05-phone.jpg"
     },
     {
       "text": "The light said room six.",
-      "scene": "desk",
-      "phone_light": true
+      "image": "scenes/05-phone.jpg"
     },
     {
       "text": "Maya. You left me here.",
@@ -73,32 +50,44 @@
       "voice_fx": {
         "phone": true
       },
-      "scene": "door",
-      "label": "6",
-      "sfx": "whisper"
+      "sfx": "whisper",
+      "image": "scenes/06-maya-call.jpg"
     },
     {
       "text": "I never told anyone here my name.",
-      "scene": "desk",
-      "chars": [
-        {
-          "who": "maya",
-          "x": 0.5,
-          "scale": 0.78
-        }
-      ]
+      "image": "scenes/07-maya-realize.jpg"
     },
     {
       "text": "Then the key to room six fell off its hook.",
-      "scene": "desk",
-      "missing_key": 6,
-      "sfx": "thud"
+      "sfx": "thud",
+      "image": "scenes/08-key.jpg",
+      "clip": "clips/08-key.mp4"
     },
     {
       "text": "And the door behind me creaked open.",
-      "scene": "door",
-      "open": true,
-      "sfx": "creak"
+      "sfx": "creak",
+      "image": "scenes/09-door.jpg",
+      "clip": "clips/09-door.mp4"
     }
-  ]
+  ],
+  "assets": {
+    "higgsfield_project": "bdbcb192-1cde-453c-b8ad-916b78675b26",
+    "images": {
+      "01-motel": "cdeeb110-e267-486a-b9ce-2353945368af",
+      "02-desk-hale": "37c7975f-45eb-46b5-b80c-405aa3d7bd5c",
+      "03-hale-warning": "6e30b2f6-8dfe-4b24-8b68-0b5c35f27b49",
+      "04-walkway": "2d24bb8a-0fd9-4865-8a28-c0c47b8e7b32",
+      "05-phone": "0fbd16c5-e477-4eda-b9d0-1bdb19bc87b5",
+      "06-maya-call": "6d5fcfc1-5653-4011-9562-132e0aebdc6f",
+      "07-maya-realize": "c52cd05d-65ad-4be7-86cb-75c0b2216f88",
+      "08-key": "4fbf277d-500d-4b18-8950-668342b4f612",
+      "09-door": "4fad2981-d819-4329-96b1-9bd517e3e8bf"
+    },
+    "clips": {
+      "03-hale-warning": "d33774e4-d434-4800-8780-7145072659ca",
+      "08-key": "6d65eff5-ef58-48ad-b8c8-966f2561a22a",
+      "09-door": "87a9300f-65d3-42b1-bb13-d8fe4c933032"
+    },
+    "note": "clips/*.mp4 are not committed; re-download them from Higgsfield by job id"
+  }
 }

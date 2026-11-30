@@ -431,7 +431,29 @@ SCENES = {"house": scene_house, "motel": scene_motel, "desk": scene_desk, "walkw
           "door": scene_door, "hallway": scene_hallway, "phone": scene_phone, "black": scene_black}
 
 
+def cover(im, w, h):
+    sw, sh_ = im.size; k = max(w / sw, h / sh_)
+    im = im.resize((int(sw * k + 0.5), int(sh_ * k + 0.5)), Image.LANCZOS)
+    x0 = (im.width - w) // 2; y0 = (im.height - h) // 2
+    return im.crop((x0, y0, x0 + w, y0 + h))
+
+
+ASSET_ROOT = [HERE]  # set to the part folder in main()
+
+
+def asset(path):
+    return path if os.path.isabs(path) else os.path.join(ASSET_ROOT[0], path)
+
+
 def prepare_scene(ln, cast, rng, recap=False):
+    if ln.get("image"):  # route B: AI 3D still replaces the drawn set
+        a = np.array(cover(Image.open(asset(ln["image"])).convert("RGB"), BW, BH)).astype(np.float32)
+        yy, xx = np.mgrid[0:BH, 0:BW]
+        v = ((xx - BW / 2) / (BW / 1.3)) ** 2 + ((yy - BH / 2) / (BH / 1.4)) ** 2
+        a *= np.clip(1.08 - v * 0.6, 0.35, 1)[:, :, None]
+        if recap:
+            g = a.mean(axis=2, keepdims=True); a = g * np.array([1.05, 0.95, 0.78]) * 0.8 + 12
+        return np.clip(a, 0, 255).astype(np.uint8)
     im, fstr, ground, fig_h = SCENES.get(ln.get("scene"), scene_black)(rng, ln)
     chars = []
     for ch in ln.get("chars", []):
@@ -546,6 +568,7 @@ def load_cast(story, story_path):
 
 def main(story_path, out_dir):
     story = json.load(open(story_path)); os.makedirs(out_dir, exist_ok=True)
+    ASSET_ROOT[0] = os.path.dirname(os.path.abspath(story_path))
     tmp = os.path.join(out_dir, "tmp"); os.makedirs(tmp, exist_ok=True)
     bible = load_story_bible(story_path)
     cast = load_cast(story, story_path)
@@ -606,8 +629,24 @@ def main(story_path, out_dir):
                           "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", raw_video],
                          stdin=subprocess.PIPE, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
+    clip_cache = {}
+
+    def clip_frames(path):
+        if path not in clip_cache:
+            cw2, ch2 = W // 2, H // 2
+            raw = subprocess.run(["ffmpeg", "-v", "error", "-i", asset(path), "-vf",
+                                  f"fps={FPS},scale={cw2}:{ch2}:force_original_aspect_ratio=increase,crop={cw2}:{ch2}",
+                                  "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True, check=True).stdout
+            clip_cache[path] = np.frombuffer(raw, np.uint8).reshape(-1, ch2, cw2, 3)
+        return clip_cache[path]
+
     def frame_for(idx, tt):
         s0, s1, ln = spans[idx]
+        if ln.get("clip"):
+            fr_ = clip_frames(ln["clip"]); k = min(len(fr_) - 1, int((tt - s0 + ln.get("clip_offset", 0)) * FPS))
+            img = Image.fromarray(fr_[max(0, k)]).resize((W, H), Image.BICUBIC)
+            a = np.asarray(img).astype(np.float32)
+            return a * (np.array([0.8, 0.85, 0.75]) if ln.get("recap") else 1.0)
         if idx not in cache:
             cache[idx] = prepare_scene(ln, cast, rng, recap=ln.get("recap", False))
         base = cache[idx]; prog = (tt - s0) / max(0.01, s1 - s0)
