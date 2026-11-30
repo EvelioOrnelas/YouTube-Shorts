@@ -20,12 +20,9 @@ Status: **complete** · Parts: 1 · Production: 2D pilot (free tools)
 
 Maya takes the night shift at a roadside motel with one rule: never open Room 6. Room 6 knows her name.
 
-Status: **in_progress** · Parts: 5 · Production: route B: AI 3D stills (Higgsfield) animated locally + 2-3 AI video clips at key beats
+Status: **in_progress** · Parts: 2 · Production: route B: AI 3D stills (Higgsfield) animated locally + 2-3 AI video clips at key beats
 
 | Part | Status | Length | YouTube | Video file |
 |---|---|---|---|---|
 | 1 [script](stories/0002-pinewood-motel/part-1/script.json) | 🎬 built (2D pilot, not uploaded) | 46.1s | — | [mp4](https://github.com/EvelioOrnelas/YouTube-Shorts/blob/videos/0002-pinewood-motel/part-1.mp4) |
 | 2  | 📝 outlined | — | — | — |
-| 3  | 📝 outlined | — | — | — |
-| 4  | 📝 outlined | — | — | — |
-| 5  | 📝 outlined | — | — | — |

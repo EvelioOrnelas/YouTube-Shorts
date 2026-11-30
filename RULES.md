@@ -3,7 +3,7 @@
 These are the owner's standing rules for every video. Check them before writing or building anything.
 
 ## Story
-1. **Every story runs in parts.** Each part is one Short, and the story's `story.json` sets how many parts there are.
+1. **Every story is told in 2 parts** (2 Shorts). Part 1 builds to a cliffhanger. Part 2 pays it off and ends on a final eerie twist.
 2. **Every part ends on a cliffhanger line, then a hard cut to black.** Don't add a "To be continued" or "Part 2 tomorrow" end card, and don't explain the cliffhanger.
 3. **Every part after Part 1 opens with a 1–2 line recap** (shown as a faded "PREVIOUSLY" flashback).
 4. **Recurring characters.** Each story has a named cast in `story.json`. Every character has one voice, one look, one caption color, and one reference image, and these never change between parts.

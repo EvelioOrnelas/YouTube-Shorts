@@ -3,7 +3,7 @@
   "slug": "pinewood-motel",
   "title": "The Pinewood Motel",
   "status": "in_progress",
-  "total_parts": 5,
+  "total_parts": 2,
   "logline": "Maya takes the night shift at a roadside motel with one rule: never open Room 6. Room 6 knows her name.",
   "narrator": "maya",
   "production": "route B: AI 3D stills (Higgsfield) animated locally + 2-3 AI video clips at key beats",
@@ -53,50 +53,20 @@
         205,
         255
       ],
-      "role": "The voice from Room 6. Soft, patient, knows Maya.",
-      "reference_image": null
-    },
-    "danny": {
-      "name": "Danny",
-      "figure": "man",
-      "voice": "en_US-joe-medium",
-      "pitch": 1.0,
-      "speed": 1.05,
-      "reverb": 0.2,
-      "color": [
-        150,
-        225,
-        160
-      ],
-      "role": "Day-shift clerk. Friendly, skeptical, comic relief until he isn't.",
+      "role": "The voice from Room 6. Soft, patient, knows Maya. Revealed in Part 2: Maya's mother.",
       "reference_image": null
     }
   },
   "outline": [
     {
       "part": 1,
-      "beats": "Maya's first night. Hale's rule: Room 6 is never rented, never opened. 2 AM the desk phone rings from Room 6. A woman whispers 'Maya, you left me here.' Maya never told anyone her name. The Room 6 key drops from its hook.",
+      "beats": "Maya's first night shift. Mr. Hale's rule: Room 6 is never rented, never opened. 2 AM the desk phone rings from Room 6; a woman whispers 'Maya, you left me here.' Maya never told anyone her name. The Room 6 key drops off its hook.",
       "cliffhanger": "The door behind the desk creaks open."
     },
     {
       "part": 2,
-      "beats": "It's only Danny, back for his phone. Relief. He laughs off the call: the line to 6 was cut years ago. He shows her the old guest book: the last Room 6 guest, 1996, signed 'Maya'.",
-      "cliffhanger": "The signature is in Maya's handwriting."
-    },
-    {
-      "part": 3,
-      "beats": "Maya takes the key and goes to Room 6 alone. Inside: her childhood bedroom, exact. A cassette recorder plays her mother's voice saying goodnight.",
-      "cliffhanger": "Something under the bed whispers: 'You're late.'"
-    },
-    {
-      "part": 4,
-      "beats": "Hale confronts her. In 1996 a girl checked into Room 6 with her mother and never checked out. The motel 'takes one back' every thirty years. He hired Maya on purpose.",
-      "cliffhanger": "Hale locks Maya inside Room 6."
-    },
-    {
-      "part": 5,
-      "beats": "Finale. The figure in Room 6 is her mother, who stayed so Maya could leave. Maya trades places, or escapes; she walks out at dawn but the desk clock reads 1996.",
-      "cliffhanger": "Final line twist; end card teases the next series."
+      "beats": "Recap. It's Mr. Hale in the doorway, holding the old guest book. The last Room 6 guests, 1996: a mother and her 7-year-old daughter, Maya. Only the daughter checked out. Hale: the motel keeps one, and every thirty years it calls for the other. The phone rings again: her mother's voice, 'Don't come in, baby.' Maya takes the key and opens Room 6 anyway: her childhood bedroom, untouched, her mother standing in the corner with her back turned.",
+      "cliffhanger": "Her mother turns around, and she has Maya's face."
     }
   ],
   "parts": [
@@ -108,21 +78,6 @@
     },
     {
       "part": 2,
-      "status": "outlined",
-      "youtube_id": null
-    },
-    {
-      "part": 3,
-      "status": "outlined",
-      "youtube_id": null
-    },
-    {
-      "part": 4,
-      "status": "outlined",
-      "youtube_id": null
-    },
-    {
-      "part": 5,
       "status": "outlined",
       "youtube_id": null
     }
