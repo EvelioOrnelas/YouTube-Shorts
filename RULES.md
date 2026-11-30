@@ -19,7 +19,7 @@ These are the owner's standing rules for every video. Check them before writing 
 12. **Narration** is a female voice (the lead's voice when she narrates in first person). Character lines use the character's own voice, with a colored italic caption and a name tag.
 
 ## Publishing
-13. **Upload as private only.** The owner reviews each video and publishes it.
+13. **Upload as private as soon as a video finishes rendering.** This is a standing approval from the owner, so don't ask first. The owner reviews each video and publishes it himself. Never upload as public or unlisted.
 14. **Don't notify subscribers** on upload.
 15. After each upload, record the YouTube ID in `story.json` and rerun `engine/catalog.py`.
 

@@ -2,7 +2,7 @@
   "id": "0002",
   "slug": "pinewood-motel",
   "title": "The Pinewood Motel",
-  "status": "in_progress",
+  "status": "complete",
   "total_parts": 2,
   "logline": "Maya takes the night shift at a roadside motel with one rule: never open Room 6. Room 6 knows her name.",
   "narrator": "maya",
@@ -92,14 +92,14 @@
   "parts": [
     {
       "part": 1,
-      "status": "uploaded (private)",
+      "status": "published",
       "youtube_id": "DtuzwYhlpYc",
       "seconds": 44.9
     },
     {
       "part": 2,
-      "status": "built (3D, not uploaded)",
-      "youtube_id": null,
+      "status": "uploaded (private)",
+      "youtube_id": "_6buoWcrTfU",
       "seconds": 55.1
     }
   ]
