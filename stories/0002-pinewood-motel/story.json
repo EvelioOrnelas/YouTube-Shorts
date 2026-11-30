@@ -7,7 +7,7 @@
   "logline": "Maya takes the night shift at a roadside motel with one rule: never open Room 6. Room 6 knows her name.",
   "narrator": "maya",
   "production": "route B: AI 3D stills (Higgsfield) animated locally + 2-3 AI video clips at key beats",
-  "higgsfield_project": null,
+  "higgsfield_project": "bdbcb192-1cde-453c-b8ad-916b78675b26",
   "cast": {
     "maya": {
       "name": "Maya",
@@ -22,7 +22,10 @@
         255
       ],
       "role": "Narrator and lead. 20s, new night clerk, practical, scared but stubborn.",
-      "reference_image": null
+      "reference_image": {
+        "file": "characters/maya.png",
+        "higgsfield_job": "8dd5ced2-b71a-4d31-8f2e-3796a06ebb34"
+      }
     },
     "hale": {
       "name": "Mr. Hale",
@@ -37,7 +40,10 @@
         95
       ],
       "role": "Elderly owner. Gives the rule. Knows more than he says.",
-      "reference_image": null
+      "reference_image": {
+        "file": "characters/hale.png",
+        "higgsfield_job": "805bc2a7-8da2-4f95-a73b-5fd13f04ca37"
+      }
     },
     "room6": {
       "name": "Room 6",
@@ -54,7 +60,10 @@
         255
       ],
       "role": "The voice from Room 6. Soft, patient, knows Maya. Revealed in Part 2: Maya's mother.",
-      "reference_image": null
+      "reference_image": {
+        "file": "characters/room6.png",
+        "higgsfield_job": "9cffad46-c31a-4066-aa4e-e7ee73d0e64a"
+      }
     }
   },
   "outline": [
