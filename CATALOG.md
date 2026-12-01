@@ -46,5 +46,5 @@ Status: **complete** · Parts: 2 · Production: fully animated: every line is a 
 
 | Part | Status | Length | YouTube | Video file |
 |---|---|---|---|---|
-| 1 [script](stories/0004-ten-minutes-early/part-1/script.json) | 🔒 uploaded (private) | 42.06s | [watch](https://www.youtube.com/watch?v=yB9_H_kQqQQ) | [mp4](https://github.com/EvelioOrnelas/YouTube-Shorts/blob/videos/0004-ten-minutes-early/part-1.mp4) |
-| 2 [script](stories/0004-ten-minutes-early/part-2/script.json) | 🔒 uploaded (private) | 38.39s | [watch](https://www.youtube.com/watch?v=RN3lSwlyMYc) | [mp4](https://github.com/EvelioOrnelas/YouTube-Shorts/blob/videos/0004-ten-minutes-early/part-2.mp4) |
+| 1 [script](stories/0004-ten-minutes-early/part-1/script.json) | 🔒 uploaded (private) | 41.8s | [watch](https://www.youtube.com/watch?v=7nT0Lkk-Hmg) | [mp4](https://github.com/EvelioOrnelas/YouTube-Shorts/blob/videos/0004-ten-minutes-early/part-1.mp4) |
+| 2 [script](stories/0004-ten-minutes-early/part-2/script.json) | 🔒 uploaded (private) | 38.1s | [watch](https://www.youtube.com/watch?v=QWyoMKs43pk) | [mp4](https://github.com/EvelioOrnelas/YouTube-Shorts/blob/videos/0004-ten-minutes-early/part-2.mp4) |

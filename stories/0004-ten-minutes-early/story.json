@@ -87,18 +87,18 @@
     {
       "part": 1,
       "status": "uploaded (private)",
-      "youtube_id": "yB9_H_kQqQQ",
-      "seconds": 42.06,
-      "replaced_youtube_id": "P0zGvq7Gx28",
-      "note": "fully animated rebuild 2026-12-01 (every line is an AI clip); old version deleted from YouTube by the owner"
+      "youtube_id": "7nT0Lkk-Hmg",
+      "seconds": 41.8,
+      "replaced_youtube_id": "yB9_H_kQqQQ",
+      "note": "fully animated + fixed voice cuts, uploaded manually by the owner 2026-12-01 (metadata/category set via API); choppy-audio version yB9_H_kQqQQ removed from playlist, still private on channel"
     },
     {
       "part": 2,
       "status": "uploaded (private)",
-      "youtube_id": "RN3lSwlyMYc",
-      "seconds": 38.39,
-      "replaced_youtube_id": "MZKS0XSazzw",
-      "note": "fully animated rebuild 2026-12-01 (every line is an AI clip); old version deleted from YouTube by the owner"
+      "youtube_id": "QWyoMKs43pk",
+      "seconds": 38.1,
+      "replaced_youtube_id": "RN3lSwlyMYc",
+      "note": "fully animated + fixed voice cuts, uploaded manually by the owner 2026-12-01 (metadata/category set via API); choppy-audio version RN3lSwlyMYc removed from playlist, still private on channel"
     }
   ],
   "higgsfield_project": "cc51d2fd-a2df-468f-a093-baeb72e3e46c",
