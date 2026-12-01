@@ -26,52 +26,61 @@
       "text": "Something with my face walked into my house ten minutes before I did.",
       "recap": true,
       "image": "scenes/p1-recap.jpg",
-      "note": "reuse Part 1 09-two-lenas still for the PREVIOUSLY recap"
+      "note": "reuse Part 1 09-two-lenas still for the PREVIOUSLY recap",
+      "audio": "voice/00.mp3"
     },
     {
       "text": "Jess grabbed two pens off the counter.",
       "image": "scenes/01-pens.jpg",
-      "note": "Jess's RIGHT hand snatching two pens from the kitchen counter (she's still the real Jess here)"
+      "note": "Jess's RIGHT hand snatching two pens from the kitchen counter (she's still the real Jess here)",
+      "audio": "voice/01.mp3"
     },
     {
       "text": "Both of you. Write your name. Now.",
       "speaker": "jess",
       "image": "scenes/02-jess-orders.jpg",
-      "note": "Jess holding out the pens and a notepad, stern"
+      "note": "Jess holding out the pens and a notepad, stern",
+      "audio": "voice/02.mp3"
     },
     {
       "text": "I wrote mine. It wrote its own, slow and careful.",
       "image": "scenes/03-writing.jpg",
-      "note": "two hands writing on the notepad side by side; Lena right-handed, the copy LEFT-handed"
+      "note": "two hands writing on the notepad side by side; Lena right-handed, the copy LEFT-handed",
+      "audio": "voice/03.mp3"
     },
     {
       "text": "Every letter was backwards. Like in a mirror.",
       "image": "scenes/04-backwards-name.jpg",
       "clip": "clips/04-backwards-name.mp4",
-      "note": "close-up of the notepad: 'Lena' in neat writing, and below it 'Lena' perfectly mirror-reversed"
+      "note": "close-up of the notepad: 'Lena' in neat writing, and below it 'Lena' perfectly mirror-reversed",
+      "audio": "voice/04.mp3"
     },
     {
       "text": "It smiled, backed up the stairs into the hallway mirror... and was gone.",
       "image": "scenes/05-into-mirror.jpg",
       "clip": "clips/05-into-mirror.mp4",
-      "note": "the Mirror Lena stepping backward into the tall hallway mirror at the top of the stairs; its reflection swallows it"
+      "note": "the Mirror Lena stepping backward into the tall hallway mirror at the top of the stairs; its reflection swallows it",
+      "audio": "voice/05.mp3"
     },
     {
       "text": "Jess let out a shaky breath.",
       "image": "scenes/06-jess-relief.jpg",
-      "note": "Jess sagging against the wall, hand on her chest"
+      "note": "Jess sagging against the wall, hand on her chest",
+      "audio": "voice/06.mp3"
     },
     {
       "text": "Okay. You're you.",
       "speaker": "jess",
       "image": "scenes/07-jess-smile.jpg",
-      "note": "Jess smiling, a little too still"
+      "note": "Jess smiling, a little too still",
+      "audio": "voice/07.mp3"
     },
     {
       "text": "She handed me back my pen. With her left hand.",
       "image": "scenes/08-left-hand-pen.jpg",
       "clip": "clips/08-left-hand-pen.mp4",
-      "note": "FINAL TWIST: close on Jess's LEFT hand holding out the pen; her watch is on the wrong wrist. Hard cut to black"
+      "note": "FINAL TWIST: close on Jess's LEFT hand holding out the pen; her watch is on the wrong wrist. Hard cut to black",
+      "audio": "voice/08.mp3"
     }
   ]
 }

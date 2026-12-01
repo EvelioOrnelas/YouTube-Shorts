@@ -26,7 +26,7 @@
       "role": "Narrator and lead. Late 20s, sharp, right-handed. Lives in a small two-story townhouse with her roommate Jess. Female narrator voice.",
       "reference_image": {
         "file": "characters/lena.jpg",
-        "higgsfield_job": null
+        "higgsfield_job": "c9e1705e-b30e-406f-bd01-2fb021c08b71"
       },
       "tts": {
         "engine": "elevenlabs",
@@ -45,12 +45,12 @@
       "role": "Lena's roommate, same age, cozy hoodie, messy bun. Warm and blunt. By the end of Part 2 she has been swapped too (the tell: she uses her left hand).",
       "reference_image": {
         "file": "characters/jess.jpg",
-        "higgsfield_job": null
+        "higgsfield_job": "f62f2c2a-af45-41a2-a76d-b17d204643a1"
       },
       "tts": {
         "engine": "elevenlabs",
-        "higgsfield_voice_id": "PICK: a young female ElevenLabs voice clearly different from Ainsley",
-        "name": "TBD"
+        "higgsfield_voice_id": "d0374db1-44b9-4f05-939e-0a9ae9dbbe6a",
+        "name": "Zoe"
       }
     },
     "mirror": {
@@ -65,7 +65,8 @@
       "role": "The Mirror Lena. Looks exactly like Lena but flipped: hair parted on the other side, watch on the other wrist, uses her left hand. Silent. Never speaks; only smiles.",
       "reference_image": {
         "file": "characters/mirror.jpg",
-        "higgsfield_job": null
+        "higgsfield_media": "3ca6ba8d-d6af-41a3-9f2e-5dec2197daa9",
+        "note": "Lena's reference flipped left-right"
       }
     }
   },
@@ -91,5 +92,6 @@
       "part": 2,
       "status": "written"
     }
-  ]
+  ],
+  "higgsfield_project": "cc51d2fd-a2df-468f-a093-baeb72e3e46c"
 }
