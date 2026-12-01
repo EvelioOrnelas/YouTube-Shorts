@@ -2,7 +2,7 @@
   "id": "0004",
   "slug": "ten-minutes-early",
   "title": "Ten Minutes Early",
-  "status": "written",
+  "status": "uploaded-private",
   "total_parts": 2,
   "logline": "Lena's doorbell cam films her walking into her house ten minutes before she gets home, and whatever came in first is still inside.",
   "narrator": "lena",
@@ -86,12 +86,19 @@
   "parts": [
     {
       "part": 1,
-      "status": "written"
+      "status": "uploaded-private",
+      "youtube_id": "P0zGvq7Gx28",
+      "seconds": 42.06,
+      "video": "videos branch: 0004-ten-minutes-early/part-1.mp4"
     },
     {
       "part": 2,
-      "status": "written"
+      "status": "uploaded-private",
+      "youtube_id": "MZKS0XSazzw",
+      "seconds": 38.39,
+      "video": "videos branch: 0004-ten-minutes-early/part-2.mp4"
     }
   ],
-  "higgsfield_project": "cc51d2fd-a2df-468f-a093-baeb72e3e46c"
+  "higgsfield_project": "cc51d2fd-a2df-468f-a093-baeb72e3e46c",
+  "youtube_playlist": "PLRKm-5VZVFio"
 }
