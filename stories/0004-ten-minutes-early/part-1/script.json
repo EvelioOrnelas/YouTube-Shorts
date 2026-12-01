@@ -1,0 +1,77 @@
+{
+  "id": "0004-1",
+  "title": "Ten Minutes Early, Part 1",
+  "series": {
+    "name": "Ten Minutes Early",
+    "part": 1,
+    "total_parts": 2
+  },
+  "youtube_title": "My Doorbell Cam Saw Me Get Home First (Pt 1)",
+  "description": "My doorbell camera filmed me walking into my house ten minutes before I got home. It never filmed me leaving.\n\nPart 2 is next. Follow so you don't miss it.\n\n#scarystories #horrorstories #shorts",
+  "tags": [
+    "scary stories",
+    "horror stories",
+    "doorbell camera horror",
+    "doorbell cam",
+    "doppelganger horror",
+    "mirror horror story",
+    "roommate horror story",
+    "caught on camera",
+    "horror series"
+  ],
+  "pinned_comment": "Two of you, one roommate. How would YOU prove you're the real one? 👀",
+  "playlist": "Ten Minutes Early",
+  "lines": [
+    {
+      "text": "My doorbell cam filmed me walking in at 9:42. I got home at 9:52.",
+      "image": "scenes/01-doorbell-footage.jpg",
+      "note": "FIRST FRAME (H2): fisheye doorbell-cam view of Lena at her front door, '9:42 PM' timestamp burned into the corner, night, porch light"
+    },
+    {
+      "text": "Same coat. Same keys. It even waved at the camera, like I always do.",
+      "image": "scenes/02-wave.jpg",
+      "clip": "clips/02-wave.mp4",
+      "note": "same doorbell-cam framing; the figure looks up into the lens and waves, with its LEFT hand"
+    },
+    {
+      "text": "But it waved with its left hand. I'm right-handed.",
+      "image": "scenes/03-phone-zoom.jpg",
+      "note": "over-the-shoulder: Lena's phone showing the paused clip, the raised left hand clear. The clue"
+    },
+    {
+      "text": "And the footage never showed it leave.",
+      "image": "scenes/04-empty-porch.jpg",
+      "note": "doorbell-cam view of the empty porch, timestamp ticking 9:43, 9:47, 9:51"
+    },
+    {
+      "text": "My roommate Jess looked up from the couch.",
+      "image": "scenes/05-jess-couch.jpg",
+      "note": "cozy living room, TV glow; Jess on the couch, TV remote in her LEFT hand (subtle second clue, don't frame on it)"
+    },
+    {
+      "text": "Lena? You just went upstairs.",
+      "speaker": "jess",
+      "image": "scenes/06-jess-confused.jpg",
+      "note": "close on Jess, confused, glancing toward the stairs"
+    },
+    {
+      "text": "Then the stairs creaked.",
+      "sfx": "creak",
+      "image": "scenes/07-stairs.jpg",
+      "note": "dark staircase from below, a light on upstairs"
+    },
+    {
+      "text": "And I came down them.",
+      "image": "scenes/08-mirror-lena-stairs.jpg",
+      "clip": "clips/08-mirror-lena-stairs.mp4",
+      "note": "THE REVEAL: the Mirror Lena walking down the stairs, identical but hair parted on the other side, small smile"
+    },
+    {
+      "text": "Okay... which one of you is Lena?",
+      "speaker": "jess",
+      "image": "scenes/09-two-lenas.jpg",
+      "clip": "clips/09-two-lenas.mp4",
+      "note": "Jess standing between the two Lenas, looking from one to the other. Hard cut to black"
+    }
+  ]
+}

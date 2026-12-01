@@ -1,0 +1,95 @@
+{
+  "id": "0004",
+  "slug": "ten-minutes-early",
+  "title": "Ten Minutes Early",
+  "status": "written",
+  "total_parts": 2,
+  "logline": "Lena's doorbell cam films her walking into her house ten minutes before she gets home, and whatever came in first is still inside.",
+  "narrator": "lena",
+  "production": "route B: AI 3D stills (Higgsfield) animated locally + 2-3 AI video clips at key beats",
+  "research": {
+    "trend_scan": "research/trend-scan-2026-11-30.md",
+    "trend_used": "'Caught on camera / something in the background' (doorbell-cam footage), a top scary-TikTok format, plus a doppelganger that's spotted by a visual tell rather than a copied voice (voice-copying is rested per H5).",
+    "why_the_hook_works": "Line 1 is an impossible, specific fact with timestamps (on camera at 9:42, home at 9:52) over a fisheye doorbell-cam frame, a curiosity gap the viewer gets instantly and can check against the image. Rule H1/H2.",
+    "comment_bait": "Part 1 ends on Jess asking which one is Lena, so viewers argue how they'd prove they're real. Part 2's last line rewards anyone who remembered the left-hand clue.",
+    "avoids": "No 'one rule', no phone calls, no knocking, no voice copying (story log, last 2 stories)."
+  },
+  "cast": {
+    "lena": {
+      "name": "Lena",
+      "figure": "woman",
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "role": "Narrator and lead. Late 20s, sharp, right-handed. Lives in a small two-story townhouse with her roommate Jess. Female narrator voice.",
+      "reference_image": {
+        "file": "characters/lena.jpg",
+        "higgsfield_job": null
+      },
+      "tts": {
+        "engine": "elevenlabs",
+        "higgsfield_voice_id": "731b4ffe-e95e-59f4-8c00-81608936091f",
+        "name": "Ainsley"
+      }
+    },
+    "jess": {
+      "name": "Jess",
+      "figure": "woman",
+      "color": [
+        255,
+        140,
+        170
+      ],
+      "role": "Lena's roommate, same age, cozy hoodie, messy bun. Warm and blunt. By the end of Part 2 she has been swapped too (the tell: she uses her left hand).",
+      "reference_image": {
+        "file": "characters/jess.jpg",
+        "higgsfield_job": null
+      },
+      "tts": {
+        "engine": "elevenlabs",
+        "higgsfield_voice_id": "PICK: a young female ElevenLabs voice clearly different from Ainsley",
+        "name": "TBD"
+      }
+    },
+    "mirror": {
+      "name": "???",
+      "figure": "woman",
+      "eyes": false,
+      "color": [
+        175,
+        215,
+        255
+      ],
+      "role": "The Mirror Lena. Looks exactly like Lena but flipped: hair parted on the other side, watch on the other wrist, uses her left hand. Silent. Never speaks; only smiles.",
+      "reference_image": {
+        "file": "characters/mirror.jpg",
+        "higgsfield_job": null
+      }
+    }
+  },
+  "outline": [
+    {
+      "part": 1,
+      "beats": "Cold open on doorbell-cam footage: Lena walks in at 9:42, but she got home at 9:52. The figure waves at the camera like she always does, but with its LEFT hand; Lena is right-handed (the clue). The footage never shows it leave. Inside, Jess on the couch says Lena just went upstairs. The stairs creak, and a second Lena comes down.",
+      "cliffhanger": "Jess: 'Okay... which one of you is Lena?'"
+    },
+    {
+      "part": 2,
+      "beats": "Recap. Jess grabs two pens and makes both write their name. The double writes slowly, and every letter is mirror-reversed. It smiles, backs up the stairs into the hallway mirror and is gone. Jess, relieved, says Lena's the real one and hands back the pen, with her left hand. Jess was swapped too (she was home alone with it for ten minutes).",
+      "cliffhanger": "Final twist: 'With her left hand.' Hard cut to black."
+    }
+  ],
+  "story_logic": "The fair clue is planted in Part 1 line 3: the copy uses its left hand because it's a mirror image. Part 2 proves it with mirror writing and the exit into the mirror, then turns the same tell on Jess: she hands the pen back left-handed, so the 'rescuer' is a mirror copy too. The setup supports it: Jess was home alone with the copy for the ten minutes before Lena arrived. Sharp viewers can also spot Jess holding the TV remote in her left hand in Part 1's couch still.",
+  "parts": [
+    {
+      "part": 1,
+      "status": "written"
+    },
+    {
+      "part": 2,
+      "status": "written"
+    }
+  ]
+}

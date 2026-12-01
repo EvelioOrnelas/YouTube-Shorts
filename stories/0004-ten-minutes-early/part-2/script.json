@@ -1,0 +1,77 @@
+{
+  "id": "0004-2",
+  "title": "Ten Minutes Early, Part 2",
+  "series": {
+    "name": "Ten Minutes Early",
+    "part": 2,
+    "total_parts": 2
+  },
+  "youtube_title": "Only One of Us Could Write My Name (Pt 2)",
+  "description": "Two of me in one living room, and my roommate had to pick. She had one test.\n\nWatch Part 1 first: https://www.youtube.com/watch?v=PART1_ID\n\n#scarystories #horrorstories #shorts",
+  "tags": [
+    "scary stories",
+    "horror stories",
+    "doppelganger horror",
+    "mirror horror story",
+    "doorbell camera horror",
+    "roommate horror story",
+    "mirror writing",
+    "horror series",
+    "scary story part 2"
+  ],
+  "pinned_comment": "So when did the real Jess get swapped? 👀",
+  "playlist": "Ten Minutes Early",
+  "lines": [
+    {
+      "text": "Something with my face walked into my house ten minutes before I did.",
+      "recap": true,
+      "image": "scenes/p1-recap.jpg",
+      "note": "reuse Part 1 09-two-lenas still for the PREVIOUSLY recap"
+    },
+    {
+      "text": "Jess grabbed two pens off the counter.",
+      "image": "scenes/01-pens.jpg",
+      "note": "Jess's RIGHT hand snatching two pens from the kitchen counter (she's still the real Jess here)"
+    },
+    {
+      "text": "Both of you. Write your name. Now.",
+      "speaker": "jess",
+      "image": "scenes/02-jess-orders.jpg",
+      "note": "Jess holding out the pens and a notepad, stern"
+    },
+    {
+      "text": "I wrote mine. It wrote its own, slow and careful.",
+      "image": "scenes/03-writing.jpg",
+      "note": "two hands writing on the notepad side by side; Lena right-handed, the copy LEFT-handed"
+    },
+    {
+      "text": "Every letter was backwards. Like in a mirror.",
+      "image": "scenes/04-backwards-name.jpg",
+      "clip": "clips/04-backwards-name.mp4",
+      "note": "close-up of the notepad: 'Lena' in neat writing, and below it 'Lena' perfectly mirror-reversed"
+    },
+    {
+      "text": "It smiled, backed up the stairs into the hallway mirror... and was gone.",
+      "image": "scenes/05-into-mirror.jpg",
+      "clip": "clips/05-into-mirror.mp4",
+      "note": "the Mirror Lena stepping backward into the tall hallway mirror at the top of the stairs; its reflection swallows it"
+    },
+    {
+      "text": "Jess let out a shaky breath.",
+      "image": "scenes/06-jess-relief.jpg",
+      "note": "Jess sagging against the wall, hand on her chest"
+    },
+    {
+      "text": "Okay. You're you.",
+      "speaker": "jess",
+      "image": "scenes/07-jess-smile.jpg",
+      "note": "Jess smiling, a little too still"
+    },
+    {
+      "text": "She handed me back my pen. With her left hand.",
+      "image": "scenes/08-left-hand-pen.jpg",
+      "clip": "clips/08-left-hand-pen.mp4",
+      "note": "FINAL TWIST: close on Jess's LEFT hand holding out the pen; her watch is on the wrong wrist. Hard cut to black"
+    }
+  ]
+}
