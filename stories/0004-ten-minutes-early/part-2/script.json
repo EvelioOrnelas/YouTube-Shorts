@@ -7,7 +7,7 @@
     "total_parts": 2
   },
   "youtube_title": "Only One of Us Could Write My Name (Pt 2)",
-  "description": "Two of me in one living room, and my roommate had to pick. She had one test.\n\nWatch Part 1 first: https://www.youtube.com/watch?v=P0zGvq7Gx28\n\n#scarystories #horrorstories #shorts",
+  "description": "Two of me in one living room, and my roommate had to pick. She had one test.\n\nWatch Part 1 first: https://www.youtube.com/watch?v=yB9_H_kQqQQ\n\n#scarystories #horrorstories #shorts",
   "tags": [
     "scary stories",
     "horror stories",
@@ -27,26 +27,30 @@
       "recap": true,
       "image": "scenes/p1-recap.jpg",
       "note": "reuse Part 1 09-two-lenas still for the PREVIOUSLY recap",
-      "audio": "voice/00.mp3"
+      "audio": "voice/00.mp3",
+      "clip": "clips/p1-recap-slow.mp4"
     },
     {
       "text": "Jess grabbed two pens off the counter.",
       "image": "scenes/01-pens.jpg",
       "note": "Jess's RIGHT hand snatching two pens from the kitchen counter (she's still the real Jess here)",
-      "audio": "voice/01.mp3"
+      "audio": "voice/01.mp3",
+      "clip": "clips/01-pens.mp4"
     },
     {
       "text": "Both of you. Write your name. Now.",
       "speaker": "jess",
       "image": "scenes/02-jess-orders.jpg",
       "note": "Jess holding out the pens and a notepad, stern",
-      "audio": "voice/02.mp3"
+      "audio": "voice/02.mp3",
+      "clip": "clips/02-jess-orders.mp4"
     },
     {
       "text": "I wrote mine. It wrote its own, slow and careful.",
       "image": "scenes/03-writing.jpg",
       "note": "two hands writing on the notepad side by side; Lena right-handed, the copy LEFT-handed",
-      "audio": "voice/03.mp3"
+      "audio": "voice/03.mp3",
+      "clip": "clips/03-writing.mp4"
     },
     {
       "text": "Every letter was backwards. Like in a mirror.",
@@ -66,14 +70,16 @@
       "text": "Jess let out a shaky breath.",
       "image": "scenes/06-jess-relief.jpg",
       "note": "Jess sagging against the wall, hand on her chest",
-      "audio": "voice/06.mp3"
+      "audio": "voice/06.mp3",
+      "clip": "clips/06-jess-relief.mp4"
     },
     {
       "text": "Okay. You're you.",
       "speaker": "jess",
       "image": "scenes/07-jess-smile.jpg",
       "note": "Jess smiling, a little too still",
-      "audio": "voice/07.mp3"
+      "audio": "voice/07.mp3",
+      "clip": "clips/07-jess-smile.mp4"
     },
     {
       "text": "She handed me back my pen. With her left hand.",
@@ -82,5 +88,15 @@
       "note": "FINAL TWIST: close on Jess's LEFT hand holding out the pen; her watch is on the wrong wrist. Hard cut to black",
       "audio": "voice/08.mp3"
     }
-  ]
+  ],
+  "assets": {
+    "full_animation_clips": {
+      "0": "586b086f-852f-4e50-8e9e-d2468b1b5617",
+      "1": "7e453a3b-d34b-431c-b345-054756981ad3",
+      "2": "4a001887-4ad9-4f02-b819-f29d015d3faa",
+      "3": "b5cb12e2-e138-4430-bbbc-b3bed543b713",
+      "6": "0ba97903-aa58-4a08-b655-30446cdce110",
+      "7": "ad45c9d1-3f86-43cc-9ed2-6ef60c12fa32"
+    }
+  }
 }

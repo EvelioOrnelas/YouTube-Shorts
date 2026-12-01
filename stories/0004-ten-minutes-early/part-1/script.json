@@ -26,12 +26,13 @@
       "text": "My doorbell cam filmed me walking in at 9:42. I got home at 9:52.",
       "image": "scenes/01-doorbell-footage.jpg",
       "note": "FIRST FRAME (H2): fisheye doorbell-cam view of Lena at her front door, '9:42 PM' timestamp burned into the corner, night, porch light",
-      "audio": "voice/00.mp3"
+      "audio": "voice/00.mp3",
+      "clip": "clips/01-doorbell-footage.mp4"
     },
     {
       "text": "Same coat. Same keys. It even waved at the camera, like I always do.",
       "image": "scenes/02-wave.jpg",
-      "clip": "clips/02-wave.mp4",
+      "clip": "clips/02-wave8.mp4",
       "note": "same doorbell-cam framing; the figure looks up into the lens and waves, with its LEFT hand",
       "audio": "voice/01.mp3"
     },
@@ -39,33 +40,38 @@
       "text": "But it waved with its left hand. I'm right-handed.",
       "image": "scenes/03-phone-zoom.jpg",
       "note": "over-the-shoulder: Lena's phone showing the paused clip, the raised left hand clear. The clue",
-      "audio": "voice/02.mp3"
+      "audio": "voice/02.mp3",
+      "clip": "clips/03-phone-zoom.mp4"
     },
     {
       "text": "And the footage never showed it leave.",
       "image": "scenes/04-empty-porch.jpg",
       "note": "doorbell-cam view of the empty porch, timestamp ticking 9:43, 9:47, 9:51",
-      "audio": "voice/03.mp3"
+      "audio": "voice/03.mp3",
+      "clip": "clips/04-empty-porch.mp4"
     },
     {
       "text": "My roommate Jess looked up from the couch.",
       "image": "scenes/05-jess-couch.jpg",
       "note": "cozy living room, TV glow; Jess on the couch, TV remote in her LEFT hand (subtle second clue, don't frame on it)",
-      "audio": "voice/04.mp3"
+      "audio": "voice/04.mp3",
+      "clip": "clips/05-jess-couch.mp4"
     },
     {
       "text": "Lena? You just went upstairs.",
       "speaker": "jess",
       "image": "scenes/06-jess-confused.jpg",
       "note": "close on Jess, confused, glancing toward the stairs",
-      "audio": "voice/05.mp3"
+      "audio": "voice/05.mp3",
+      "clip": "clips/06-jess-confused.mp4"
     },
     {
       "text": "Then the stairs creaked.",
       "sfx": "creak",
       "image": "scenes/07-stairs.jpg",
       "note": "dark staircase from below, a light on upstairs",
-      "audio": "voice/06.mp3"
+      "audio": "voice/06.mp3",
+      "clip": "clips/07-stairs.mp4"
     },
     {
       "text": "And I came down them.",
@@ -78,9 +84,20 @@
       "text": "Okay... which one of you is Lena?",
       "speaker": "jess",
       "image": "scenes/09-two-lenas.jpg",
-      "clip": "clips/09-two-lenas.mp4",
+      "clip": "clips/09-two-lenas-slow.mp4",
       "note": "Jess standing between the two Lenas, looking from one to the other. Hard cut to black",
       "audio": "voice/08.mp3"
     }
-  ]
+  ],
+  "assets": {
+    "full_animation_clips": {
+      "0": "d9be3e26-f2a6-40bb-a3de-1d4aa8ef3d27",
+      "1": "5de6dbc4-4bdc-4bdf-8999-eb445d3e57e8",
+      "2": "0b4e61cb-32cf-486b-b51b-1f8a6717d54a",
+      "3": "5a6bf602-8870-4c26-b1ea-6d5f523daee4",
+      "4": "cfa3af78-87bf-48cb-a738-36e124cc3901",
+      "5": "1a36785e-2ec0-4e7d-9e7b-4217418d2b83",
+      "6": "01c98ec7-208e-4dc8-95b3-c6828429a3c2"
+    }
+  }
 }

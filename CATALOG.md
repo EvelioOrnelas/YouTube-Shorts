@@ -42,9 +42,9 @@ Status: **complete** · Parts: 2 · Production: route B: AI 3D stills (Higgsfiel
 
 Lena's doorbell cam films her walking into her house ten minutes before she gets home, and whatever came in first is still inside.
 
-Status: **complete** · Parts: 2 · Production: route B: AI 3D stills (Higgsfield) animated locally + 2-3 AI video clips at key beats
+Status: **complete** · Parts: 2 · Production: fully animated: every line is a Higgsfield seedance_2_0 clip (start image = scene still), narration/voices unchanged
 
 | Part | Status | Length | YouTube | Video file |
 |---|---|---|---|---|
-| 1 [script](stories/0004-ten-minutes-early/part-1/script.json) | 🔒 uploaded (private) | 42.06s | [watch](https://www.youtube.com/watch?v=P0zGvq7Gx28) | [mp4](https://github.com/EvelioOrnelas/YouTube-Shorts/blob/videos/0004-ten-minutes-early/part-1.mp4) |
-| 2 [script](stories/0004-ten-minutes-early/part-2/script.json) | 🔒 uploaded (private) | 38.39s | [watch](https://www.youtube.com/watch?v=MZKS0XSazzw) | [mp4](https://github.com/EvelioOrnelas/YouTube-Shorts/blob/videos/0004-ten-minutes-early/part-2.mp4) |
+| 1 [script](stories/0004-ten-minutes-early/part-1/script.json) | 🔒 uploaded (private) | 42.06s | [watch](https://www.youtube.com/watch?v=yB9_H_kQqQQ) | [mp4](https://github.com/EvelioOrnelas/YouTube-Shorts/blob/videos/0004-ten-minutes-early/part-1.mp4) |
+| 2 [script](stories/0004-ten-minutes-early/part-2/script.json) | 🔒 uploaded (private) | 38.39s | [watch](https://www.youtube.com/watch?v=RN3lSwlyMYc) | [mp4](https://github.com/EvelioOrnelas/YouTube-Shorts/blob/videos/0004-ten-minutes-early/part-2.mp4) |

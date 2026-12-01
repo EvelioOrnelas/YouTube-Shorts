@@ -6,7 +6,7 @@
   "total_parts": 2,
   "logline": "Lena's doorbell cam films her walking into her house ten minutes before she gets home, and whatever came in first is still inside.",
   "narrator": "lena",
-  "production": "route B: AI 3D stills (Higgsfield) animated locally + 2-3 AI video clips at key beats",
+  "production": "fully animated: every line is a Higgsfield seedance_2_0 clip (start image = scene still), narration/voices unchanged",
   "research": {
     "trend_scan": "research/trend-scan-2026-11-30.md",
     "trend_used": "'Caught on camera / something in the background' (doorbell-cam footage), a top scary-TikTok format, plus a doppelganger that's spotted by a visual tell rather than a copied voice (voice-copying is rested per H5).",
@@ -87,14 +87,18 @@
     {
       "part": 1,
       "status": "uploaded (private)",
-      "youtube_id": "P0zGvq7Gx28",
-      "seconds": 42.06
+      "youtube_id": "yB9_H_kQqQQ",
+      "seconds": 42.06,
+      "replaced_youtube_id": "P0zGvq7Gx28",
+      "note": "fully animated rebuild 2026-12-01 (every line is an AI clip); old upload still on channel, private, removed from playlist"
     },
     {
       "part": 2,
       "status": "uploaded (private)",
-      "youtube_id": "MZKS0XSazzw",
-      "seconds": 38.39
+      "youtube_id": "RN3lSwlyMYc",
+      "seconds": 38.39,
+      "replaced_youtube_id": "MZKS0XSazzw",
+      "note": "fully animated rebuild 2026-12-01 (every line is an AI clip); old upload still on channel, private, removed from playlist"
     }
   ],
   "higgsfield_project": "cc51d2fd-a2df-468f-a093-baeb72e3e46c",
