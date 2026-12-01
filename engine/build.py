@@ -122,14 +122,13 @@ def parse_sfx(s):
 
 
 def drone(seconds, rng):
+    """Clean, low ambient bed: soft detuned tones with a slow swell. No noise/hiss (it read as static)."""
     t = env_t(seconds)
-    brown = np.cumsum(rng.standard_normal(len(t))); brown -= np.convolve(brown, np.ones(4000) / 4000, mode="same")
-    brown /= (np.abs(brown).max() + 1e-9)
-    swell = 0.6 + 0.4 * np.sin(2 * np.pi * t / 11.0)
-    tone = (np.sin(2 * np.pi * 55 * t) + np.sin(2 * np.pi * 58.3 * t) + 0.4 * np.sin(2 * np.pi * 110.5 * t)) / 2.4
-    hiss = np.sin(2 * np.pi * 1975 * t + 3 * np.sin(2 * np.pi * 0.07 * t)) * 0.012
+    swell = 0.55 + 0.45 * np.sin(2 * np.pi * t / 9.0) ** 2
+    tone = (np.sin(2 * np.pi * 55 * t) + 0.8 * np.sin(2 * np.pi * 55.4 * t)
+            + 0.35 * np.sin(2 * np.pi * 82.4 * t + 0.6 * np.sin(2 * np.pi * 0.05 * t))) / 2.15
     fade = np.minimum(1, t / 2.0) * np.minimum(1, (seconds - t) / 1.5)
-    return (brown * 0.10 + tone * 0.07 * swell + hiss) * fade
+    return tone * 0.06 * swell * fade
 
 
 # ---------------- characters (silhouettes) ----------------
@@ -643,7 +642,7 @@ def main(story_path, out_dir):
 
     # 3. frames
     cache = {}
-    grains = [(rng.standard_normal((H, W, 1)) * 6).astype(np.float32) for _ in range(8)]
+    grains = [(rng.standard_normal((H, W, 1)) * 1.5).astype(np.float32) for _ in range(8)]
     endcard = endcard_image(story) if use_card else np.zeros((H, W, 3), np.float32)
     nframes = int(total * FPS); flick = 1.0; xfade = 10
     shocks = [st for st, name in sfx_events if name in ("knock", "thud", "sting")]
