@@ -36,7 +36,7 @@ Status: **complete** · Parts: 2 · Production: route B: AI 3D stills (Higgsfiel
 | Part | Status | Length | YouTube | Video file |
 |---|---|---|---|---|
 | 1 [script](stories/0003-snow-cabin/part-1/script.json) | 🔒 uploaded (private) | 50.6s | [watch](https://www.youtube.com/watch?v=lzfr8cV9qPM) | [mp4](https://github.com/EvelioOrnelas/YouTube-Shorts/blob/videos/0003-snow-cabin/part-1.mp4) |
-| 2 [script](stories/0003-snow-cabin/part-2/script.json) | 🔒 uploaded (private) | 54.1s | [watch](https://www.youtube.com/watch?v=oeEiwlwv5OI) | [mp4](https://github.com/EvelioOrnelas/YouTube-Shorts/blob/videos/0003-snow-cabin/part-2.mp4) |
+| 2 [script](stories/0003-snow-cabin/part-2/script.json) | • ready to upload (private): fully animated version replaces oeEiwlwv5OI | 54.1s | [watch](https://www.youtube.com/watch?v=oeEiwlwv5OI) | — |
 
 ## 0004 · Ten Minutes Early
 

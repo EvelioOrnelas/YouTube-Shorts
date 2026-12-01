@@ -84,10 +84,10 @@
     },
     {
       "part": 2,
-      "status": "uploaded (private)",
+      "status": "ready to upload (private): fully animated version replaces oeEiwlwv5OI",
       "youtube_id": "oeEiwlwv5OI",
       "seconds": 54.1,
-      "note": "re-uploaded 2026-11-30 without static (old JXcLYI-27Eg deleted)"
+      "note": "2026-12-01: owner chose the fully animated rebuild (part-2-anim/script.json, every shot a Seedance 2.5 clip). Video is videos:0003-snow-cabin/part-2.mp4. Upload it private, swap it into playlist PLTUA7bv9U5Ek at position 2 in place of oeEiwlwv5OI, then record the new youtube_id here. Previous: oeEiwlwv5OI (re-uploaded 2026-11-30 without static; older JXcLYI-27Eg deleted)."
     }
   ],
   "higgsfield_project": "eecc655a-bff4-4df3-932b-c95fcf8f3e4d",
