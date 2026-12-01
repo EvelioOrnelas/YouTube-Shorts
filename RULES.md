@@ -11,7 +11,20 @@ These are the owner's standing rules for every video. Check them before writing 
 6. **Don't show a character before the story reveals them.**
 7. **Original stories only.** No retold creepypastas, movies, books or urban legends, and no real people.
 8. **PG-13:** no gore, sexual content or self-harm.
-9. **Under 59 seconds.** That's usually 9–12 lines and 90–130 words, including the recap.
+9. **Under 59 seconds; aim for 35–48 s per part.** That's usually 8–11 lines and 80–115 words, including the recap. Story Shorts lose viewers past about 50 s.
+
+## Research (do this before writing each story)
+R1. **Trend scan.** Read the newest file in `research/trend-scan-*.md`. If it's more than 7 days old, run a new scan first: search the web for what's trending in scary and horror Shorts and TikTok (setups, hook styles, lengths). Save it as `research/trend-scan-YYYY-MM-DD.md`. Borrow *patterns*, never plots (rule 7 still applies).
+R2. **Story log.** Read `research/story-log.md`. Don't reuse a setup type or threat from either of the last 2 stories. After writing, add the new story's row.
+R3. **Our own numbers.** Once videos have been public for 48 hours or more, note their viewed-vs-swiped rate and average % viewed in the story log's Results column (the owner can read them from YouTube Studio if Claude can't reach Analytics). Lean toward the hook styles that win.
+R4. **Write down the reasoning.** In `story.json`, add a `research` field: which trend or pattern this story draws on, and why its hook should stop the scroll.
+
+## Hook and pacing
+H1. **The first line is the strangest moment, not setup.** Line 1 must contain a specific, wrong-feeling fact (e.g. "My doorbell cam showed me coming home, ten minutes before I did."). Explain the backstory afterward, in one line at most.
+H2. **The first frame matches the first line,** and something visibly odd is already on screen. Never open on an establishing shot.
+H3. **Something new on screen every 3–4 seconds** (a new still, a camera move to a new detail, or a clip). No line holds one image longer than about 4 s.
+H4. **Part 1 ends on a choice or a reveal the viewer will argue about** in the comments, not just a noise.
+H5. **Vary the formula.** "One rule," late-night phone calls or knocking, and voice copying are rested until the story log shows 3 stories without them.
 
 ## Look and sound
 10. **3D style (route B).** Pixar-style 3D AI stills of the cast and sets, generated with Higgsfield using each character's reference image. They're animated in `engine/build.py` with camera moves, depth and flicker, plus **2–3 real AI video clips** at the key beats (the reveal and the cliffhanger).
