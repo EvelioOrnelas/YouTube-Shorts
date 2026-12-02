@@ -1,0 +1,90 @@
+{
+  "id": "0005",
+  "slug": "neighbor-4b",
+  "title": "The Neighbor in 4B",
+  "status": "in_progress",
+  "total_parts": 2,
+  "logline": "Claire keeps finding friendly notes from her neighbor in 4B, but 4B was walled off behind her bedroom closet, and nobody who lived in her apartment ever moved out.",
+  "narrator": "claire",
+  "production": "route B: AI 3D stills (Higgsfield) animated locally + 2-3 AI video clips at key beats",
+  "cast": {
+    "claire": {
+      "name": "Claire",
+      "figure": "woman",
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "role": "Narrator and lead. 20s, just moved into apartment 4A of an old brick building. Practical, a little too polite to complain. Female narrator voice.",
+      "reference_image": {
+        "file": "characters/claire.jpg",
+        "higgsfield_job": null
+      },
+      "tts": null
+    },
+    "alvarez": {
+      "name": "Mrs. Alvarez",
+      "figure": "old_woman",
+      "color": [
+        240,
+        170,
+        110
+      ],
+      "role": "The building manager. 60s, warm, tired, always holding a ring of keys. Calls everyone 'honey'. Knows more about 4A than she says.",
+      "reference_image": {
+        "file": "characters/alvarez.jpg",
+        "higgsfield_job": null
+      },
+      "tts": null
+    },
+    "fourb": {
+      "name": "4B",
+      "figure": "figure",
+      "eyes": true,
+      "color": [
+        175,
+        225,
+        190
+      ],
+      "role": "The neighbor in 4B. Writes the notes on old grocery receipts and 'reads' them in a soft voice made of several young women whispering together. It is the previous tenants of 4A, all of them, living in the walled-off apartment. Never shown until Part 2's final line, and then only as faint shapes of several women in the dark of the closet.",
+      "reference_image": {
+        "file": "characters/fourb.jpg",
+        "higgsfield_job": null
+      },
+      "tts": null
+    }
+  },
+  "outline": [
+    {
+      "part": 1,
+      "beats": "Cold open: every night a note slides under Claire's door, signed 'Your neighbor in 4B'. The notes are friendly but know too much (she hums when she cooks; she sleeps with her closet open: 'I can see you'). Hidden clue: every note is written on the back of an old grocery receipt. Claire asks the manager, Mrs. Alvarez, who lives in 4B: nobody; when the last girl in Claire's unit moved out, they walled 4B off, behind Claire's bedroom closet. That night Claire shuts the closet; at 3 a.m. a receipt slides out from under the closet door.",
+      "cliffhanger": "4B: 'She's lying. Nobody ever moves out of 4A.'"
+    },
+    {
+      "part": 2,
+      "beats": "Recap. Claire flips every receipt over (pays off the clue): they aren't hers; each has a different rewards-card name: Dana, Ruth, Marisol. Mrs. Alvarez admits those are the girls who had 4A before her, and they all 'left in the night, never took a thing'. Claire realizes they didn't move out, they moved next door: 4B is the girls. She packs to leave that night. A new note sits on her suitcase, and this receipt has her own name on it.",
+      "cliffhanger": "4B: 'Leaving in the night? That's how they all moved in.'"
+    }
+  ],
+  "story_logic": "Part 1 asks who 4B is and whether Mrs. Alvarez is lying, since 4B is a sealed apartment behind Claire's closet. The fair clue is that every note is on the back of an old grocery receipt (shown in the first stills, said once, casually). In Part 2 Claire flips them: each receipt carries a different former tenant's name, so the notes come from the girls who 'moved out' of 4A, which proves Alvarez's story false and answers 'Nobody ever moves out of 4A'. The final twist follows from Alvarez's own words ('they all left in the night'): Claire is about to leave in the night, and the newest note is on her own receipt, so she's already being added to 4B.",
+  "research": {
+    "trend_scan": "research/trend-scan-2026-11-30.md",
+    "trend_used": "'I think my house might be haunted' documented-evidence style (physical notes the viewer can read on screen) plus original folklore about a building, a fresh angle on the 'something lives with me' fear. No voices copied, no impostor double.",
+    "why_the_hook_works": "Line 1 is a specific, wrong-feeling fact over a frame of a note on the floor: a neighbor who leaves you notes every night. The viewer can read the note, and the friendliness is what makes it creepy. Rule H1/H2.",
+    "comment_bait": "Part 1 ends with the note accusing the manager: 'She's lying. Nobody ever moves out of 4A.' Viewers argue who to trust and guess what 4B is. Part 2 rewards anyone who noticed the receipts.",
+    "avoids": "No 'one rule', no phone calls, no knocking, no voice copying, no doppelganger/impostor (used in 0003 and 0004), no snow, motel or doorbell cam."
+  },
+  "parts": [
+    {
+      "part": 1,
+      "status": "written",
+      "youtube_id": null
+    },
+    {
+      "part": 2,
+      "status": "written",
+      "youtube_id": null
+    }
+  ]
+}

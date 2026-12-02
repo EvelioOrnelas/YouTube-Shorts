@@ -1,0 +1,81 @@
+{
+  "id": "0005-2",
+  "title": "The Neighbor in 4B, Part 2",
+  "series": {
+    "name": "The Neighbor in 4B",
+    "part": 2,
+    "total_parts": 2
+  },
+  "youtube_title": "Nobody Ever Moves Out of Apartment 4A (Pt 2)",
+  "description": "The notes from 4B said the manager was lying. So I turned the notes over and read the other side.\n\nWatch Part 1 first: https://www.youtube.com/watch?v=PART1_ID\n\n#scarystories #horrorstories #shorts",
+  "tags": [
+    "scary stories",
+    "horror stories",
+    "apartment horror story",
+    "creepy neighbor",
+    "notes under the door",
+    "walled off apartment",
+    "haunted apartment",
+    "horror series",
+    "scary story part 2"
+  ],
+  "pinned_comment": "Should Claire have stayed one more night, or was it already too late? 👀",
+  "playlist": "The Neighbor in 4B",
+  "lines": [
+    {
+      "text": "The notes were coming from behind my closet. The last one said nobody ever moves out of 4A.",
+      "recap": true,
+      "image": "scenes/p1-recap.jpg",
+      "note": "reuse Part 1 stills 09-receipt-slides / 10-closet-dark for the faded PREVIOUSLY recap"
+    },
+    {
+      "text": "I dumped every note on my bed and flipped the receipts over.",
+      "image": "scenes/01-receipts-bed.jpg"
+    },
+    {
+      "text": "They weren't mine. Each one had a different name on the front. Dana. Ruth. Marisol.",
+      "image": "scenes/02-receipt-names.jpg",
+      "clip": "clips/02-receipt-names.mp4",
+      "note": "payoff of Part 1's clue: close-up of three receipts, 'REWARDS MEMBER: DANA', 'RUTH', 'MARISOL' printed on the fronts"
+    },
+    {
+      "text": "I showed Mrs. Alvarez.",
+      "image": "scenes/03-show-alvarez.jpg"
+    },
+    {
+      "text": "Those are the girls who had your unit before you.",
+      "speaker": "alvarez",
+      "image": "scenes/04-alvarez-pale.jpg",
+      "note": "Alvarez holding the receipts, gone pale"
+    },
+    {
+      "text": "They all left in the night. Never took a thing.",
+      "speaker": "alvarez",
+      "image": "scenes/04-alvarez-pale.jpg",
+      "note": "remember this line: the final twist turns on 'left in the night'"
+    },
+    {
+      "text": "They didn't move out. They moved next door.",
+      "image": "scenes/05-closet-wall.jpg",
+      "note": "Claire staring at the back wall of her closet"
+    },
+    {
+      "text": "So I packed a bag. I wasn't staying another hour.",
+      "image": "scenes/06-packing.jpg",
+      "note": "night, Claire stuffing clothes into a suitcase on the bed"
+    },
+    {
+      "text": "On top of my suitcase was one more note. This receipt had my name on it.",
+      "image": "scenes/07-suitcase-note.jpg",
+      "sfx": "sting",
+      "note": "receipt front: 'REWARDS MEMBER: CLAIRE'"
+    },
+    {
+      "text": "Leaving in the night? That's how they all moved in.",
+      "speaker": "fourb",
+      "image": "scenes/08-closet-girls.jpg",
+      "clip": "clips/08-closet-girls.mp4",
+      "note": "final twist and first time 4B is shown: the closet door creaks open on darkness, faint pale shapes of several young women standing close together inside. Hard cut to black"
+    }
+  ]
+}
