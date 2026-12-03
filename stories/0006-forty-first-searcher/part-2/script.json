@@ -1,0 +1,89 @@
+{
+  "id": "0006-2",
+  "title": "The Forty-First Searcher, Part 2",
+  "series": {
+    "name": "The Forty-First Searcher",
+    "part": 2,
+    "total_parts": 2
+  },
+  "youtube_title": "How Did He Know About Her Red Scarf? (Pt 2)",
+  "description": "My search partner swore he knew where my sister was, if I came alone. Then I remembered something he never should have known.\n\nWatch Part 1 first: https://www.youtube.com/watch?v=PART1_ID\n\n#scarystories #horrorstories #shorts",
+  "tags": [
+    "scary stories",
+    "horror stories",
+    "search party horror story",
+    "missing sister",
+    "the forty-first searcher",
+    "forest horror story",
+    "mountain horror",
+    "extra person horror",
+    "horror series",
+    "scary story part 2"
+  ],
+  "pinned_comment": "So who's under that red scarf? 👀",
+  "playlist": "The Forty-First Searcher",
+  "lines": [
+    {
+      "text": "At midnight there was one searcher too many, and my partner Cal swore he knew where my sister was.",
+      "recap": true,
+      "image": "scenes/p1-recap.jpg",
+      "note": "reuse Part 1 stills 01-headcount / 10-choose for the PREVIOUSLY recap"
+    },
+    {
+      "text": "I almost went with him. Then I remembered the red scarf.",
+      "image": "scenes/01-tess-remembers.jpg"
+    },
+    {
+      "text": "Wren bought it at the trailhead the morning she vanished. She sent me one selfie in it. Only me.",
+      "image": "scenes/02-selfie.jpg",
+      "note": "Tess's phone: Wren's selfie at the trailhead sign, wearing the new red scarf"
+    },
+    {
+      "text": "It wasn't on any flyer. Nobody down here had ever seen it.",
+      "image": "scenes/03-flyer-again.jpg",
+      "note": "same flyer as Part 1 line 3: no scarf"
+    },
+    {
+      "text": "Cal had seen her. Up here. After.",
+      "image": "scenes/04-cal-smile.jpg",
+      "clip": "clips/04-cal-smile.mp4",
+      "note": "payoff of the clue; Cal's smile holds a beat too long"
+    },
+    {
+      "text": "I blew my whistle three times.",
+      "image": "scenes/05-whistle.jpg",
+      "sfx": "whistle x3"
+    },
+    {
+      "text": "You shouldn't have done that, Tess.",
+      "speaker": "cal",
+      "image": "scenes/06-cal-backs-away.jpg",
+      "voice_fx": {
+        "pitch": 0.85,
+        "flat": true
+      },
+      "note": "Cal's warm voice gone flat and low"
+    },
+    {
+      "text": "He stepped back into the fog, and the fog closed around him.",
+      "image": "scenes/07-fog-closes.jpg",
+      "clip": "clips/07-fog-closes.mp4"
+    },
+    {
+      "text": "Forty-one. Still one too many. Somebody pair up with Tess.",
+      "speaker": "ortiz",
+      "image": "scenes/08-recount.jpg"
+    },
+    {
+      "text": "A woman I'd never seen stepped up beside me, her face hidden under her hood.",
+      "image": "scenes/09-hooded-woman.jpg",
+      "note": "first time the hooded woman is shown; from the side/behind, no face"
+    },
+    {
+      "text": "She pulled a red scarf up over her mouth.",
+      "image": "scenes/10-red-scarf.jpg",
+      "note": "final twist: Wren's red scarf; hard cut to black, no end card",
+      "clip": "clips/10-red-scarf.mp4"
+    }
+  ]
+}

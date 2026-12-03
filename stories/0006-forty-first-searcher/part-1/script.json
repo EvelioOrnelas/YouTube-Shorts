@@ -1,0 +1,84 @@
+{
+  "id": "0006-1",
+  "title": "The Forty-First Searcher, Part 1",
+  "series": {
+    "name": "The Forty-First Searcher",
+    "part": 1,
+    "total_parts": 2
+  },
+  "youtube_title": "My Sister's Search Party Had One Extra (Pt 1)",
+  "description": "Forty people signed up to search the mountain for my missing sister. At midnight, the ranger counted forty-one, and my partner said he knew where she was.\n\nPart 2 is next. Follow so you don't miss it.\n\n#scarystories #horrorstories #shorts",
+  "tags": [
+    "scary stories",
+    "horror stories",
+    "search party horror story",
+    "missing sister",
+    "the forty-first searcher",
+    "forest horror story",
+    "mountain horror",
+    "extra person horror",
+    "horror series",
+    "scary story part 1"
+  ],
+  "pinned_comment": "Who is Cal really, and would you go with him? 👀",
+  "playlist": "The Forty-First Searcher",
+  "lines": [
+    {
+      "text": "Forty people signed up to search the mountain for my missing sister. At midnight, the ranger counted forty-one.",
+      "image": "scenes/01-headcount.jpg",
+      "clip": "clips/01-headcount.mp4",
+      "note": "hook: line of searchers with flashlights in the fog, one beam too many at the far end. No faces on the extra"
+    },
+    {
+      "text": "Somebody here didn't sign in. Nobody leaves their partner tonight.",
+      "speaker": "ortiz",
+      "image": "scenes/02-ortiz-clipboard.jpg"
+    },
+    {
+      "text": "My sister Wren had been lost on Blackpine Mountain for two days.",
+      "image": "scenes/03-flyer.jpg",
+      "note": "missing flyer on a tree; Wren's photo has NO scarf"
+    },
+    {
+      "text": "My partner was Cal, a kind volunteer who said he'd searched these woods before.",
+      "image": "scenes/04-cal.jpg",
+      "note": "first time Cal is shown"
+    },
+    {
+      "text": "Don't worry. She'll have that red scarf pulled up. She'll stay warm.",
+      "speaker": "cal",
+      "image": "scenes/05-cal-reassures.jpg",
+      "note": "hidden clue: nobody but Tess knows about the scarf. Say it warmly and casually; Tess doesn't react"
+    },
+    {
+      "text": "We swept our flashlights through the fog, calling her name for an hour.",
+      "image": "scenes/06-fog-search.jpg"
+    },
+    {
+      "text": "Then Cal stopped, and switched his flashlight off.",
+      "image": "scenes/07-flashlight-off.jpg",
+      "sfx": "click"
+    },
+    {
+      "text": "I know where Wren is. But it has to be just you and me.",
+      "speaker": "cal",
+      "image": "scenes/08-cal-dark.jpg",
+      "clip": "clips/08-cal-dark.mp4",
+      "voice_fx": {
+        "whisper": true
+      }
+    },
+    {
+      "text": "Behind us, Ortiz was calling everyone back to sign the sheet again.",
+      "image": "scenes/09-distant-lights.jpg",
+      "note": "far-off flashlights gathering at the trailhead, small and far away"
+    },
+    {
+      "text": "If they come, she's gone for good. Choose, Tess. Now.",
+      "speaker": "cal",
+      "image": "scenes/10-choose.jpg",
+      "clip": "clips/10-choose.mp4",
+      "note": "cliffhanger: Cal holds out his hand toward the dark trees; hard cut to black, no end card"
+    }
+  ]
+}

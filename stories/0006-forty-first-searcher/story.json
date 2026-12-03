@@ -1,0 +1,104 @@
+{
+  "id": "0006",
+  "slug": "forty-first-searcher",
+  "title": "The Forty-First Searcher",
+  "status": "in_progress",
+  "total_parts": 2,
+  "logline": "Forty people sign up to search Blackpine Mountain for Tess's missing sister, but at midnight the ranger counts forty-one, and Tess's friendly partner says he knows where her sister is, if she comes alone.",
+  "narrator": "tess",
+  "production": "route B: AI 3D stills (Higgsfield) animated locally + 2-3 AI video clips at key beats",
+  "research": {
+    "trend_scan": "research/trend-scan-2026-11-30.md",
+    "trend_used": "Curiosity-gap cold open with a specific, countable wrong fact (40 signed up, 41 counted), plus original folklore about a place (a mountain where search parties pick up one extra searcher). Fair-play 'how did he know that?' clue the viewer can catch on a rewatch.",
+    "why_the_hook_works": "Line 1 is a number that doesn't add up, over a frame of a search line in the fog with one flashlight beam too many. Everyone instantly starts counting. Rule H1/H2.",
+    "comment_bait": "Part 1 ends on a choice: go alone with Cal, who says he knows where Wren is, or stay with the group and maybe lose her for good. Viewers argue whether Cal is the extra and whether they'd go. Part 2 rewards anyone who caught that nobody but Tess knew about the red scarf.",
+    "avoids": "No 'one rule', no phone calls, no knocking, no voice copying, no mirror double, no notes, no apartment, motel, cabin, snow or doorbell cam. Outdoors in fog instead of a home."
+  },
+  "cast": {
+    "tess": {
+      "name": "Tess",
+      "figure": "woman",
+      "color": [
+        255,
+        255,
+        255
+      ],
+      "role": "Narrator and lead. Early 20s, determined, exhausted, searching for her younger sister. Female narrator voice.",
+      "reference_image": {
+        "file": "characters/tess.jpg",
+        "higgsfield_job": null
+      },
+      "tts": null
+    },
+    "cal": {
+      "name": "Cal",
+      "figure": "man",
+      "color": [
+        150,
+        215,
+        160
+      ],
+      "role": "The extra searcher. Looks like a kind, ordinary volunteer in his 40s (gray fleece, knit cap, easy smile). He's the thing on Blackpine that joins search parties and leads a partner away. First shown at Part 1 line 4. In Part 2 he steps into the fog and comes back as a hooded woman wearing Wren's red scarf (final line only, face hidden).",
+      "reference_image": {
+        "file": "characters/cal.jpg",
+        "higgsfield_job": null
+      },
+      "tts": null
+    },
+    "ortiz": {
+      "name": "Ranger Ortiz",
+      "figure": "woman",
+      "color": [
+        245,
+        170,
+        80
+      ],
+      "role": "Park ranger in her 50s running the search. Clipped, tired, in charge. Does the headcounts.",
+      "reference_image": {
+        "file": "characters/ortiz.jpg",
+        "higgsfield_job": null
+      },
+      "tts": null
+    },
+    "wren": {
+      "name": "Wren",
+      "figure": "girl",
+      "color": [
+        230,
+        90,
+        90
+      ],
+      "role": "Tess's missing younger sister, about 18. No lines. Only ever seen in the photo on the missing-person flyer (no scarf in that photo) and in the trailhead selfie in Part 2 (wearing the new red scarf).",
+      "reference_image": {
+        "file": "characters/wren.jpg",
+        "higgsfield_job": null
+      },
+      "tts": null
+    }
+  },
+  "outline": [
+    {
+      "part": 1,
+      "beats": "Cold open: 40 signed up to search for Wren, Ortiz counts 41 at midnight. Ortiz: somebody didn't sign in, nobody leaves their partner. Wren's flyer. Tess's partner is Cal, a kind volunteer. Hidden clue: Cal says Wren will have 'that red scarf' pulled up. They search the fog. Cal switches off his flashlight and says he knows where Wren is, but it has to be just the two of them. Behind them Ortiz calls everyone back to re-sign the sheet.",
+      "cliffhanger": "Cal: 'If they come, she's gone for good. Choose, Tess. Now.'"
+    },
+    {
+      "part": 2,
+      "beats": "Recap. Tess almost goes, then remembers the scarf: Wren bought it at the trailhead the morning she vanished and sent only Tess a selfie in it. It isn't on any flyer, so Cal could only know about it if he'd seen Wren up here, after. Tess blows her whistle three times. Cal: 'You shouldn't have done that, Tess.' He steps back into the fog and it closes around him. Ortiz recounts: still forty-one, and assigns Tess a new partner.",
+      "cliffhanger": "A woman Tess has never seen steps up beside her, face hidden under her hood, and pulls a red scarf up over her mouth."
+    }
+  ],
+  "story_logic": "The count says one searcher on the mountain didn't sign in. Part 1 plants the clue in Cal's kind line: he knows Wren is wearing a red scarf. Part 2 explains that the scarf was bought the morning Wren vanished and only Tess ever saw it (one selfie), so Cal can only know about it by meeting Wren on the mountain after she disappeared: he's the extra, and whatever took Wren. Tess refuses and calls the group, so Cal retreats into the fog. But Ortiz's count is still forty-one, so the extra never left; it came back with a new face, and it's now wearing Wren's red scarf, standing next to Tess as her new partner.",
+  "parts": [
+    {
+      "part": 1,
+      "status": "written",
+      "youtube_id": null
+    },
+    {
+      "part": 2,
+      "status": "written",
+      "youtube_id": null
+    }
+  ]
+}
