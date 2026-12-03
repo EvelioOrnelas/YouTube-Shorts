@@ -34,26 +34,30 @@
       "speaker": "fourb",
       "image": "scenes/02-note-welcome.jpg",
       "note": "close-up of the handwritten note in Claire's hand",
-      "audio": "voice/01.mp3"
+      "audio": "voice/01.mp3",
+      "clip": "clips/02-note-welcome.mp4"
     },
     {
       "text": "Sweet, but weird. And always written on the back of an old grocery receipt.",
       "image": "scenes/03-receipts.jpg",
       "note": "hidden clue: pays off in Part 2. Show the receipt's blank back side only; keep the printed front out of view",
-      "audio": "voice/02.mp3"
+      "audio": "voice/02.mp3",
+      "clip": "clips/03-receipts.mp4"
     },
     {
       "text": "You sleep with your closet door open. I can see you.",
       "speaker": "fourb",
       "image": "scenes/04-closet-open.jpg",
       "note": "Claire asleep, dark closet gaping open beside the bed. Nothing visible inside",
-      "audio": "voice/03.mp3"
+      "audio": "voice/03.mp3",
+      "clip": "clips/04-closet-open.mp4"
     },
     {
       "text": "So I asked the building manager, Mrs. Alvarez, who lives in 4B.",
       "image": "scenes/05-alvarez-office.jpg",
       "note": "first time Alvarez is shown",
-      "audio": "voice/04.mp3"
+      "audio": "voice/04.mp3",
+      "clip": "clips/05-alvarez-office.mp4"
     },
     {
       "text": "Nobody, honey. When the last girl in your unit moved out, we walled 4B off.",
@@ -67,21 +71,24 @@
       "text": "Walled it off where?",
       "image": "scenes/07-hallway-wall.jpg",
       "note": "fresh drywall patch in the hallway where 4B's door used to be, faint outline of a door frame",
-      "audio": "voice/06.mp3"
+      "audio": "voice/06.mp3",
+      "clip": "clips/07-hallway-wall.mp4"
     },
     {
       "text": "Behind your bedroom closet.",
       "speaker": "alvarez",
       "image": "scenes/08-closet-back.jpg",
       "sfx": "sting",
-      "audio": "voice/07.mp3"
+      "audio": "voice/07.mp3",
+      "clip": "clips/08-closet-back.mp4"
     },
     {
       "text": "That night I shut the closet. At 3 a.m., a receipt slid out from under it.",
       "image": "scenes/09-receipt-slides.jpg",
-      "sfx": "paper slide",
+      "sfx": "scratch",
       "note": "same closet door as line 1, now shut, moonlight",
-      "audio": "voice/08.mp3"
+      "audio": "voice/08.mp3",
+      "clip": "clips/09-receipt-slides.mp4"
     },
     {
       "text": "She's lying. Nobody ever moves out of 4A.",

@@ -2,11 +2,11 @@
   "id": "0005",
   "slug": "neighbor-4b",
   "title": "The Neighbor in 4B",
-  "status": "in_progress",
+  "status": "in-progress",
   "total_parts": 2,
   "logline": "Claire keeps finding friendly notes from her neighbor in 4B, but 4B was walled off behind her bedroom closet, and nobody who lived in her apartment ever moved out.",
   "narrator": "claire",
-  "production": "route B: AI 3D stills (Higgsfield) animated locally + 2-3 AI video clips at key beats",
+  "production": "fully animated: every line is a Higgsfield seedance clip (2.0 std from stills, or 2.5 t2v); built 2026-12-02 during a very slow Higgsfield queue",
   "cast": {
     "claire": {
       "name": "Claire",
@@ -19,7 +19,7 @@
       "role": "Narrator and lead. 20s, just moved into apartment 4A of an old brick building. Practical, a little too polite to complain. Female narrator voice.",
       "reference_image": {
         "file": "characters/claire.jpg",
-        "higgsfield_job": null
+        "higgsfield_job": "e2c4e656-6903-44d2-8130-fe4eba44b090"
       },
       "tts": {
         "engine": "higgsfield text2speech_v2 elevenlabs",
@@ -38,7 +38,7 @@
       "role": "The building manager. 60s, warm, tired, always holding a ring of keys. Calls everyone 'honey'. Knows more about 4A than she says.",
       "reference_image": {
         "file": "characters/alvarez.jpg",
-        "higgsfield_job": null
+        "higgsfield_job": "08d54f5d-c17f-46e5-8006-4322142f6e9c"
       },
       "tts": {
         "engine": "higgsfield text2speech_v2 elevenlabs",
@@ -103,8 +103,9 @@
   "parts": [
     {
       "part": 1,
-      "status": "written",
-      "youtube_id": null
+      "status": "uploaded (private)",
+      "youtube_id": "4QXfAh0TE-Y",
+      "seconds": 53.78
     },
     {
       "part": 2,
@@ -119,5 +120,6 @@
     "fourb_luna": "9c7b4604-aee9-49c0-988c-87dd3d1ef795",
     "fourb_skye": "aa6f3028-e53f-41b0-9061-ece6d5004c07",
     "fourb_daisy": "dbe24c4b-acc0-4a97-bb12-1cdfdefc4014"
-  }
+  },
+  "youtube_playlist_id": "PLZasUONLwtcY"
 }

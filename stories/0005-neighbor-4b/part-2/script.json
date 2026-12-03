@@ -7,7 +7,7 @@
     "total_parts": 2
   },
   "youtube_title": "Nobody Ever Moves Out of Apartment 4A (Pt 2)",
-  "description": "The notes from 4B said the manager was lying. So I turned the notes over and read the other side.\n\nWatch Part 1 first: https://www.youtube.com/watch?v=PART1_ID\n\n#scarystories #horrorstories #shorts",
+  "description": "The notes from 4B said the manager was lying. So I turned the notes over and read the other side.\n\nWatch Part 1 first: https://www.youtube.com/watch?v=4QXfAh0TE-Y\n\n#scarystories #horrorstories #shorts",
   "tags": [
     "scary stories",
     "horror stories",
@@ -27,12 +27,14 @@
       "recap": true,
       "image": "scenes/p1-recap.jpg",
       "note": "reuse Part 1 stills 09-receipt-slides / 10-closet-dark for the faded PREVIOUSLY recap",
-      "audio": "voice/00.mp3"
+      "audio": "voice/00.mp3",
+      "clip": "clips/p1-recap.mp4"
     },
     {
       "text": "I dumped every note on my bed and flipped the receipts over.",
       "image": "scenes/01-receipts-bed.jpg",
-      "audio": "voice/01.mp3"
+      "audio": "voice/01.mp3",
+      "clip": "clips/01-receipts-bed.mp4"
     },
     {
       "text": "They weren't mine. Each one had a different name on the front. Dana. Ruth. Marisol.",
@@ -44,40 +46,48 @@
     {
       "text": "I showed Mrs. Alvarez.",
       "image": "scenes/03-show-alvarez.jpg",
-      "audio": "voice/03.mp3"
+      "audio": "voice/03.mp3",
+      "clip": "clips/03-show-alvarez.mp4",
+      "clip_offset": 1.5
     },
     {
       "text": "Those are the girls who had your unit before you.",
       "speaker": "alvarez",
       "image": "scenes/04-alvarez-pale.jpg",
       "note": "Alvarez holding the receipts, gone pale",
-      "audio": "voice/04.mp3"
+      "audio": "voice/04.mp3",
+      "clip": "clips/04-alvarez-pale.mp4"
     },
     {
       "text": "They all left in the night. Never took a thing.",
       "speaker": "alvarez",
       "image": "scenes/04-alvarez-pale.jpg",
       "note": "remember this line: the final twist turns on 'left in the night'",
-      "audio": "voice/05.mp3"
+      "audio": "voice/05.mp3",
+      "clip": "clips/04-alvarez-pale.mp4",
+      "clip_offset": 3.4
     },
     {
       "text": "They didn't move out. They moved next door.",
       "image": "scenes/05-closet-wall.jpg",
       "note": "Claire staring at the back wall of her closet",
-      "audio": "voice/06.mp3"
+      "audio": "voice/06.mp3",
+      "clip": "clips/05-closet-wall.mp4"
     },
     {
       "text": "So I packed a bag. I wasn't staying another hour.",
       "image": "scenes/06-packing.jpg",
       "note": "night, Claire stuffing clothes into a suitcase on the bed",
-      "audio": "voice/07.mp3"
+      "audio": "voice/07.mp3",
+      "clip": "clips/06-packing.mp4"
     },
     {
       "text": "On top of my suitcase was one more note. This receipt had my name on it.",
       "image": "scenes/07-suitcase-note.jpg",
       "sfx": "sting",
       "note": "receipt front: 'REWARDS MEMBER: CLAIRE'",
-      "audio": "voice/08.mp3"
+      "audio": "voice/08.mp3",
+      "clip": "clips/07-suitcase-note.mp4"
     },
     {
       "text": "Leaving in the night? That's how they all moved in.",
