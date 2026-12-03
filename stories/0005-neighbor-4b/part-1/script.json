@@ -26,60 +26,70 @@
       "text": "Every night, a note slides under my door, signed: your neighbor in 4B.",
       "image": "scenes/01-note-floor.jpg",
       "clip": "clips/01-note-floor.mp4",
-      "note": "hook: first frame is the folded receipt sliding in under a door. The door is her bedroom closet door (subtle visual clue), not the front door"
+      "note": "hook: first frame is the folded receipt sliding in under a door. The door is her bedroom closet door (subtle visual clue), not the front door",
+      "audio": "voice/00.mp3"
     },
     {
       "text": "Welcome, neighbor! You hum when you cook. I like it.",
       "speaker": "fourb",
       "image": "scenes/02-note-welcome.jpg",
-      "note": "close-up of the handwritten note in Claire's hand"
+      "note": "close-up of the handwritten note in Claire's hand",
+      "audio": "voice/01.mp3"
     },
     {
       "text": "Sweet, but weird. And always written on the back of an old grocery receipt.",
       "image": "scenes/03-receipts.jpg",
-      "note": "hidden clue: pays off in Part 2. Show the receipt's blank back side only; keep the printed front out of view"
+      "note": "hidden clue: pays off in Part 2. Show the receipt's blank back side only; keep the printed front out of view",
+      "audio": "voice/02.mp3"
     },
     {
       "text": "You sleep with your closet door open. I can see you.",
       "speaker": "fourb",
       "image": "scenes/04-closet-open.jpg",
-      "note": "Claire asleep, dark closet gaping open beside the bed. Nothing visible inside"
+      "note": "Claire asleep, dark closet gaping open beside the bed. Nothing visible inside",
+      "audio": "voice/03.mp3"
     },
     {
       "text": "So I asked the building manager, Mrs. Alvarez, who lives in 4B.",
       "image": "scenes/05-alvarez-office.jpg",
-      "note": "first time Alvarez is shown"
+      "note": "first time Alvarez is shown",
+      "audio": "voice/04.mp3"
     },
     {
       "text": "Nobody, honey. When the last girl in your unit moved out, we walled 4B off.",
       "speaker": "alvarez",
       "image": "scenes/06-alvarez-keys.jpg",
       "clip": "clips/06-alvarez-keys.mp4",
-      "note": "she looks away, fiddling with her key ring"
+      "note": "she looks away, fiddling with her key ring",
+      "audio": "voice/05.mp3"
     },
     {
       "text": "Walled it off where?",
       "image": "scenes/07-hallway-wall.jpg",
-      "note": "fresh drywall patch in the hallway where 4B's door used to be, faint outline of a door frame"
+      "note": "fresh drywall patch in the hallway where 4B's door used to be, faint outline of a door frame",
+      "audio": "voice/06.mp3"
     },
     {
       "text": "Behind your bedroom closet.",
       "speaker": "alvarez",
       "image": "scenes/08-closet-back.jpg",
-      "sfx": "sting"
+      "sfx": "sting",
+      "audio": "voice/07.mp3"
     },
     {
       "text": "That night I shut the closet. At 3 a.m., a receipt slid out from under it.",
       "image": "scenes/09-receipt-slides.jpg",
       "sfx": "paper slide",
-      "note": "same closet door as line 1, now shut, moonlight"
+      "note": "same closet door as line 1, now shut, moonlight",
+      "audio": "voice/08.mp3"
     },
     {
       "text": "She's lying. Nobody ever moves out of 4A.",
       "speaker": "fourb",
       "image": "scenes/10-closet-dark.jpg",
       "clip": "clips/10-closet-dark.mp4",
-      "note": "cliffhanger: slow push-in on the shut closet door, Claire frozen in bed. Hard cut to black, no end card"
+      "note": "cliffhanger: slow push-in on the shut closet door, Claire frozen in bed. Hard cut to black, no end card",
+      "audio": "voice/09.mp3"
     }
   ]
 }

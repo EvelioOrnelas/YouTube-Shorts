@@ -21,7 +21,11 @@
         "file": "characters/claire.jpg",
         "higgsfield_job": null
       },
-      "tts": null
+      "tts": {
+        "engine": "higgsfield text2speech_v2 elevenlabs",
+        "voice": "Ainsley",
+        "voice_id": "731b4ffe-e95e-59f4-8c00-81608936091f"
+      }
     },
     "alvarez": {
       "name": "Mrs. Alvarez",
@@ -36,7 +40,11 @@
         "file": "characters/alvarez.jpg",
         "higgsfield_job": null
       },
-      "tts": null
+      "tts": {
+        "engine": "higgsfield text2speech_v2 elevenlabs",
+        "voice": "Mabel",
+        "voice_id": "fa64fba4-ad02-405e-99d0-1f085d87c706"
+      }
     },
     "fourb": {
       "name": "4B",
@@ -52,7 +60,24 @@
         "file": "characters/fourb.jpg",
         "higgsfield_job": null
       },
-      "tts": null
+      "tts": {
+        "engine": "higgsfield text2speech_v2 elevenlabs",
+        "layered": [
+          {
+            "voice": "Luna",
+            "voice_id": "375a3398-e3b4-4f91-845d-42181e352899"
+          },
+          {
+            "voice": "Skye",
+            "voice_id": "1fb253b8-928b-4d29-a349-f242a71eaddf"
+          },
+          {
+            "voice": "Daisy",
+            "voice_id": "032386ec-491b-5bdc-81ac-49e9a6a2c89d"
+          }
+        ],
+        "mix": "offsets 0/70/140 ms, highpass 180 Hz, light echo"
+      }
     }
   },
   "outline": [
@@ -86,5 +111,13 @@
       "status": "written",
       "youtube_id": null
     }
-  ]
+  ],
+  "voice_jobs": {
+    "narrator_p1": "bca6ef1b-fe54-4b2e-b8b3-56e3fc0b3fe2",
+    "narrator_p2": "7d6a2bbc-a90d-49c1-af8e-5ae8339ce403",
+    "alvarez": "c166977b-357e-4657-91ed-a36e9027bef0",
+    "fourb_luna": "9c7b4604-aee9-49c0-988c-87dd3d1ef795",
+    "fourb_skye": "aa6f3028-e53f-41b0-9061-ece6d5004c07",
+    "fourb_daisy": "dbe24c4b-acc0-4a97-bb12-1cdfdefc4014"
+  }
 }
