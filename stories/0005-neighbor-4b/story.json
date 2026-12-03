@@ -2,7 +2,7 @@
   "id": "0005",
   "slug": "neighbor-4b",
   "title": "The Neighbor in 4B",
-  "status": "in-progress",
+  "status": "complete",
   "total_parts": 2,
   "logline": "Claire keeps finding friendly notes from her neighbor in 4B, but 4B was walled off behind her bedroom closet, and nobody who lived in her apartment ever moved out.",
   "narrator": "claire",
@@ -109,8 +109,9 @@
     },
     {
       "part": 2,
-      "status": "written",
-      "youtube_id": null
+      "status": "uploaded (private)",
+      "youtube_id": "dH0u-_Z0Glw",
+      "seconds": 54.32
     }
   ],
   "voice_jobs": {
