@@ -36,11 +36,12 @@ H6. **Stakes by ~8 seconds.** By the end of line 2 or 3 the viewer must know the
 
 ## Look and sound
 12. **Full animation (owner's choice, 2026-12-03).** Every line gets its own AI video clip in the Pixar-style 3D look; no static stills in the final video. Method as in the playbook: each line's still (made from the character's reference image) is the clip's `start_image`, set `"clip": "clips/NN.mp4"` on every line, build with `engine/build.py`. Talking-character shots for key lines.
-13. **Model and budget.** Full animation on `seedance_2_5` 480p costs 3 credits/s (about 100–115 per 35 s part, ~1,300 credits/month at 3 stories a week, more than the Plus plan's 1,000). **First test `seedance_2_0` Mini (0.5 credits/s, about 18 per part)** on one part; if the owner approves the quality, Mini becomes the default and 2.5 is used only for talking shots and the cliffhanger. Always quote the exact cost and get the owner's OK before generating.
+13. **Model and budget.** Full animation on `seedance_2_5` 480p costs 3 credits/s (about 100–115 per 35 s part, ~1,300 credits/month at 3 stories a week, more than the Plus plan's 1,000). **First test `seedance_2_0` Mini (0.5 credits/s, about 18 per part)** on one part; if the owner approves the quality, Mini becomes the default and 2.5 is used only for talking shots and the cliffhanger. **Standing approval (owner, 2026-12-03):** once a paid Higgsfield plan is active, generate without asking, keeping the month under 900 credits (target ≤ 60 per story); never buy plans or credits.
 14. **Narration** is a female voice (the lead's voice when she narrates in first person). Character lines use the character's own voice, with a colored italic caption and a name tag.
 
 ## Publishing
-15. **Upload as private as soon as a video finishes rendering.** This is a standing approval from the owner, so don't ask first. The owner reviews each video and publishes it himself. Never upload as public or unlisted.
+15. **Upload as private as soon as a video finishes rendering** (standing approval, don't ask). Never upload as public or unlisted.
+    **Automated publishing (owner, 2026-12-03):** the "NightlyCine publish" scheduled task makes each part public on its schedule slot (S1–S2) without asking the owner: status public, playlist public, Part 1 → Part 2 description link, engagement comment, Related video when the browser is reachable. Production is done by the "NightlyCine story + build" scheduled task (Sun/Tue/Thu).
 16. **Don't notify subscribers** on upload.
 17. After each upload, record the YouTube ID in `story.json` and rerun `engine/catalog.py`.
 
