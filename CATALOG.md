@@ -53,11 +53,11 @@ Status: **complete** · Parts: 2 · Production: fully animated: every line is a 
 
 Claire keeps finding friendly notes from her neighbor in 4B, but 4B was walled off behind her bedroom closet, and nobody who lived in her apartment ever moved out.
 
-Status: **complete** · Parts: 2 · Production: fully animated: every line is a Higgsfield seedance clip (2.0 std from stills, or 2.5 t2v); built 2026-12-02 during a very slow Higgsfield queue
+Status: **publishing** · Parts: 2 · Production: fully animated: every line is a Higgsfield seedance clip (2.0 std from stills, or 2.5 t2v); built 2026-12-02 during a very slow Higgsfield queue
 
 | Part | Status | Length | YouTube | Video file |
 |---|---|---|---|---|
-| 1 [script](stories/0005-neighbor-4b/part-1/script.json) | 🔒 uploaded (private) | 53.78s | [watch](https://www.youtube.com/watch?v=4QXfAh0TE-Y) | [mp4](https://github.com/EvelioOrnelas/YouTube-Shorts/blob/videos/0005-neighbor-4b/part-1.mp4) |
+| 1 [script](stories/0005-neighbor-4b/part-1/script.json) | ✅ published | 53.78s | [watch](https://www.youtube.com/watch?v=4QXfAh0TE-Y) | [mp4](https://github.com/EvelioOrnelas/YouTube-Shorts/blob/videos/0005-neighbor-4b/part-1.mp4) |
 | 2 [script](stories/0005-neighbor-4b/part-2/script.json) | 🔒 uploaded (private) | 54.32s | [watch](https://www.youtube.com/watch?v=dH0u-_Z0Glw) | [mp4](https://github.com/EvelioOrnelas/YouTube-Shorts/blob/videos/0005-neighbor-4b/part-2.mp4) |
 
 ## 0006 · The Forty-First Searcher
