@@ -9,6 +9,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'   # hourly: picks up videos published from anywhere (e.g. Villa Ripe)
 
 permissions:
   contents: read
@@ -20,6 +22,7 @@ concurrency:
 
 jobs:
   snapshot:
+    if: github.event_name != 'schedule'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -119,4 +122,40 @@ jobs:
             gh issue create --title "Video thumbnails" --label thumbnails --body-file "$RUNNER_TEMP/thumbs.md"
           else
             gh issue edit "$num" --body-file "$RUNNER_TEMP/thumbs.md"
+          fi
+
+  channel-thumbs:
+    # Thumbnails for the channel's latest public videos, from YouTube's public feed.
+    runs-on: ubuntu-latest
+    steps:
+      - name: Build channel thumbnails
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CHANNEL_ID: UCQfZ8ZFmEu6Tu-7k5NOnz0Q
+        run: |
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          python3 - "$RUNNER_TEMP/yt.md" <<'PY'
+          import os, re, sys, json, base64, subprocess, urllib.request
+          tmp = os.environ["RUNNER_TEMP"]
+          feed = urllib.request.urlopen(f"https://www.youtube.com/feeds/videos.xml?channel_id={os.environ['CHANNEL_ID']}").read().decode()
+          ids = re.findall(r"<yt:videoId>([^<]+)</yt:videoId>", feed)
+          out = []
+          for vid in ids:
+              try:
+                  subprocess.run(["curl", "-sfL", "-o", f"{tmp}/h.jpg", f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"], check=True)
+                  subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", f"{tmp}/h.jpg",
+                                  "-vf", "crop=ih*9/16:ih,scale=72:-2", "-q:v", "7", f"{tmp}/c.jpg"], check=True)
+              except Exception as e:
+                  print("skip", vid, e); continue
+              out.append({"youtube_id": vid, "img": "data:image/jpeg;base64," + base64.b64encode(open(f"{tmp}/c.jpg", "rb").read()).decode()})
+          body = ("Auto-generated thumbnails for the channel's latest public videos (hourly). Don't edit; it gets overwritten.\n\n```json\n"
+                  + json.dumps({"thumbs": out}) + "\n```\n")
+          open(sys.argv[1], "w").write(body)
+          PY
+          gh label create channel-thumbnails --color 5319e7 --description "Read by the Accounts Dashboard" --force -R "$GITHUB_REPOSITORY"
+          num=$(gh issue list -R "$GITHUB_REPOSITORY" --label channel-thumbnails --state open --json number --jq '.[0].number')
+          if [ -z "$num" ]; then
+            gh issue create -R "$GITHUB_REPOSITORY" --title "Channel thumbnails" --label channel-thumbnails --body-file "$RUNNER_TEMP/yt.md"
+          else
+            gh issue edit "$num" -R "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/yt.md"
           fi
