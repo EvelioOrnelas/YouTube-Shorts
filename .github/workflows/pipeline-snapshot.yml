@@ -3,7 +3,8 @@ name: Video pipeline snapshot for dashboard
 # Copies every story's parts (status, YouTube ID, TikTok status, titles and
 # whether the .mp4 is on the videos branch) into one issue, "Video pipeline",
 # so the Accounts Dashboard can show them and offer Publish / Post buttons.
-# Read-only on the repo; it only writes that one issue.
+# It also keeps a "Video thumbnails" issue: one small frame per finished part.
+# Read-only on the repo; it only writes those two issues.
 on:
   push:
     branches: [main]
@@ -78,4 +79,44 @@ jobs:
             gh issue create --title "Video pipeline" --label pipeline --body-file "$RUNNER_TEMP/body.md"
           else
             gh issue edit "$num" --body-file "$RUNNER_TEMP/body.md"
+          fi
+      - name: Build thumbnails
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          python3 - "$RUNNER_TEMP/videos.json" "$RUNNER_TEMP/thumbs.md" <<'PY'
+          import json, sys, subprocess, base64, pathlib, urllib.parse, os
+          repo = os.environ["GITHUB_REPOSITORY"]
+          paths = sorted(json.load(open(sys.argv[1])), reverse=True)
+          ids = {}
+          for sj in pathlib.Path('stories').glob('*/story.json'):
+              s = json.loads(sj.read_text())
+              for p in s.get('parts', []):
+                  ids[f"{sj.parent.name}/part-{p.get('part')}.mp4"] = p.get('youtube_id') or ''
+          out, size = [], 0
+          tmp = os.environ["RUNNER_TEMP"]
+          for path in paths:
+              url = f"https://raw.githubusercontent.com/{repo}/videos/" + urllib.parse.quote(path)
+              try:
+                  subprocess.run(["curl", "-sfL", "-o", f"{tmp}/v.mp4", url], check=True)
+                  subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", "1.5", "-i", f"{tmp}/v.mp4",
+                                  "-frames:v", "1", "-vf", "scale=108:-2", "-q:v", "7", f"{tmp}/t.jpg"], check=True)
+              except Exception as e:
+                  print("skip", path, e); continue
+              b64 = base64.b64encode(open(f"{tmp}/t.jpg", "rb").read()).decode()
+              if size + len(b64) > 58000:
+                  break
+              size += len(b64)
+              out.append({"video_path": path, "youtube_id": ids.get(path, ""), "img": "data:image/jpeg;base64," + b64})
+          body = ("Auto-generated thumbnails (newest parts first). Don't edit; it gets overwritten.\n\n```json\n"
+                  + json.dumps({"thumbs": out}) + "\n```\n")
+          open(sys.argv[2], "w").write(body)
+          PY
+          gh label create thumbnails --color 1d76db --description "Read by the Accounts Dashboard" --force
+          num=$(gh issue list --label thumbnails --state open --json number --jq '.[0].number')
+          if [ -z "$num" ]; then
+            gh issue create --title "Video thumbnails" --label thumbnails --body-file "$RUNNER_TEMP/thumbs.md"
+          else
+            gh issue edit "$num" --body-file "$RUNNER_TEMP/thumbs.md"
           fi
