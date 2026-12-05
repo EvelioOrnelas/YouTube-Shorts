@@ -1,0 +1,81 @@
+name: Video pipeline snapshot for dashboard
+
+# Copies every story's parts (status, YouTube ID, TikTok status, titles and
+# whether the .mp4 is on the videos branch) into one issue, "Video pipeline",
+# so the Accounts Dashboard can show them and offer Publish / Post buttons.
+# Read-only on the repo; it only writes that one issue.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: pipeline-snapshot
+  cancel-in-progress: true
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Build snapshot body
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh api "repos/${GITHUB_REPOSITORY}/git/trees/videos?recursive=1" --jq '[.tree[] | select(.path | endswith(".mp4")) | .path]' > "$RUNNER_TEMP/videos.json" || echo '[]' > "$RUNNER_TEMP/videos.json"
+          python3 - "$RUNNER_TEMP/videos.json" "$RUNNER_TEMP/body.md" <<'PY'
+          import json, sys, pathlib
+          videos = set(json.load(open(sys.argv[1])))
+          out = []
+          for sdir in sorted(pathlib.Path('stories').iterdir()):
+              sj = sdir / 'story.json'
+              if not sj.is_file():
+                  continue
+              s = json.loads(sj.read_text())
+              slug = sdir.name
+              parts = {p.get('part'): p for p in s.get('parts', [])}
+              for n in range(1, int(s.get('total_parts') or len(parts) or 0) + 1):
+                  p = parts.get(n, {})
+                  sc = {}
+                  scf = sdir / f'part-{n}' / 'script.json'
+                  if scf.is_file():
+                      try:
+                          sc = json.loads(scf.read_text())
+                      except Exception:
+                          sc = {}
+                  vpath = f'{slug}/part-{n}.mp4'
+                  tt = p.get('tiktok') or {}
+                  out.append({
+                      'key': f'{slug}#{n}',
+                      'story_id': s.get('id'), 'story': s.get('title'), 'slug': slug, 'part': n,
+                      'total_parts': s.get('total_parts'),
+                      'status': p.get('status') or ('written' if scf.is_file() else 'outlined'),
+                      'youtube_id': p.get('youtube_id') or '',
+                      'seconds': p.get('seconds'),
+                      'youtube_title': sc.get('youtube_title') or sc.get('title') or '',
+                      'description': sc.get('description') or '',
+                      'video_path': vpath if vpath in videos else '',
+                      'tiktok_status': tt.get('status') or '',
+                  })
+          body = ("Auto-generated from stories/*/story.json on every push. "
+                  "Don't edit this issue; it gets overwritten.\n\n```json\n"
+                  + json.dumps({'parts': out}, ensure_ascii=False, indent=1) + "\n```\n")
+          open(sys.argv[2], 'w').write(body)
+          PY
+      - name: Create or update the snapshot issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh label create pipeline --color 0e8a16 --description "Read by the Accounts Dashboard" --force
+          num=$(gh issue list --label pipeline --state open --json number --jq '.[0].number')
+          if [ -z "$num" ]; then
+            gh issue create --title "Video pipeline" --label pipeline --body-file "$RUNNER_TEMP/body.md"
+          else
+            gh issue edit "$num" --body-file "$RUNNER_TEMP/body.md"
+          fi
